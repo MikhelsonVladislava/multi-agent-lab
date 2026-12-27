@@ -1,0 +1,2102 @@
+{
+  "seed": 42,
+  "method": "greedy",
+  "quota_weight": 0.001,
+  "rounds": [
+    {
+      "round": 1,
+      "owner_id": 43,
+      "flat_id": 27,
+      "institution": "Институт 2",
+      "bid": null,
+      "bidders": 0,
+      "price": null
+    },
+    {
+      "round": 2,
+      "owner_id": 93,
+      "flat_id": 102,
+      "institution": "Институт 2",
+      "bid": null,
+      "bidders": 0,
+      "price": null
+    },
+    {
+      "round": 3,
+      "owner_id": 233,
+      "flat_id": 82,
+      "institution": "Институт 4",
+      "bid": null,
+      "bidders": 0,
+      "price": null
+    },
+    {
+      "round": 4,
+      "owner_id": 0,
+      "flat_id": 2,
+      "institution": "Институт 9",
+      "bid": null,
+      "bidders": 0,
+      "price": null
+    },
+    {
+      "round": 5,
+      "owner_id": 5,
+      "flat_id": 32,
+      "institution": "Институт 9",
+      "bid": null,
+      "bidders": 0,
+      "price": null
+    },
+    {
+      "round": 6,
+      "owner_id": 159,
+      "flat_id": 7,
+      "institution": "Институт 12",
+      "bid": null,
+      "bidders": 0,
+      "price": null
+    },
+    {
+      "round": 7,
+      "owner_id": 165,
+      "flat_id": 17,
+      "institution": "Институт 8",
+      "bid": null,
+      "bidders": 0,
+      "price": null
+    },
+    {
+      "round": 8,
+      "owner_id": 7,
+      "flat_id": 81,
+      "institution": "Институт 9",
+      "bid": null,
+      "bidders": 0,
+      "price": null
+    },
+    {
+      "round": 9,
+      "owner_id": 149,
+      "flat_id": 31,
+      "institution": "Институт 1",
+      "bid": null,
+      "bidders": 0,
+      "price": null
+    },
+    {
+      "round": 10,
+      "owner_id": 99,
+      "flat_id": 36,
+      "institution": "Институт 1",
+      "bid": null,
+      "bidders": 0,
+      "price": null
+    },
+    {
+      "round": 11,
+      "owner_id": 204,
+      "flat_id": 12,
+      "institution": "Институт 5",
+      "bid": null,
+      "bidders": 0,
+      "price": null
+    },
+    {
+      "round": 12,
+      "owner_id": 119,
+      "flat_id": 1,
+      "institution": "Институт 7",
+      "bid": null,
+      "bidders": 0,
+      "price": null
+    },
+    {
+      "round": 13,
+      "owner_id": 212,
+      "flat_id": 176,
+      "institution": "Институт 4",
+      "bid": null,
+      "bidders": 0,
+      "price": null
+    },
+    {
+      "round": 14,
+      "owner_id": 56,
+      "flat_id": 112,
+      "institution": "Институт 8",
+      "bid": null,
+      "bidders": 0,
+      "price": null
+    },
+    {
+      "round": 15,
+      "owner_id": 77,
+      "flat_id": 22,
+      "institution": "Институт 3",
+      "bid": null,
+      "bidders": 0,
+      "price": null
+    },
+    {
+      "round": 16,
+      "owner_id": 108,
+      "flat_id": 37,
+      "institution": "Институт 11",
+      "bid": null,
+      "bidders": 0,
+      "price": null
+    },
+    {
+      "round": 17,
+      "owner_id": 167,
+      "flat_id": 42,
+      "institution": "Институт 9",
+      "bid": null,
+      "bidders": 0,
+      "price": null
+    },
+    {
+      "round": 18,
+      "owner_id": 188,
+      "flat_id": 62,
+      "institution": "Институт 12",
+      "bid": null,
+      "bidders": 0,
+      "price": null
+    },
+    {
+      "round": 19,
+      "owner_id": 58,
+      "flat_id": 21,
+      "institution": "Институт 3",
+      "bid": null,
+      "bidders": 0,
+      "price": null
+    },
+    {
+      "round": 20,
+      "owner_id": 25,
+      "flat_id": 6,
+      "institution": "Институт 11",
+      "bid": null,
+      "bidders": 0,
+      "price": null
+    },
+    {
+      "round": 21,
+      "owner_id": 87,
+      "flat_id": 56,
+      "institution": "Институт 12",
+      "bid": null,
+      "bidders": 0,
+      "price": null
+    },
+    {
+      "round": 22,
+      "owner_id": 111,
+      "flat_id": 3,
+      "institution": "Институт 4",
+      "bid": null,
+      "bidders": 0,
+      "price": null
+    },
+    {
+      "round": 23,
+      "owner_id": 136,
+      "flat_id": 166,
+      "institution": "Институт 7",
+      "bid": null,
+      "bidders": 0,
+      "price": null
+    },
+    {
+      "round": 24,
+      "owner_id": 202,
+      "flat_id": 220,
+      "institution": "Институт 9",
+      "bid": null,
+      "bidders": 0,
+      "price": null
+    },
+    {
+      "round": 25,
+      "owner_id": 203,
+      "flat_id": 110,
+      "institution": "Институт 7",
+      "bid": null,
+      "bidders": 0,
+      "price": null
+    },
+    {
+      "round": 26,
+      "owner_id": 11,
+      "flat_id": 47,
+      "institution": "Институт 1",
+      "bid": null,
+      "bidders": 0,
+      "price": null
+    },
+    {
+      "round": 27,
+      "owner_id": 12,
+      "flat_id": 52,
+      "institution": "Институт 6",
+      "bid": null,
+      "bidders": 0,
+      "price": null
+    },
+    {
+      "round": 28,
+      "owner_id": 121,
+      "flat_id": 57,
+      "institution": "Институт 5",
+      "bid": null,
+      "bidders": 0,
+      "price": null
+    },
+    {
+      "round": 29,
+      "owner_id": 144,
+      "flat_id": 67,
+      "institution": "Институт 9",
+      "bid": null,
+      "bidders": 0,
+      "price": null
+    },
+    {
+      "round": 30,
+      "owner_id": 145,
+      "flat_id": 72,
+      "institution": "Институт 11",
+      "bid": null,
+      "bidders": 0,
+      "price": null
+    },
+    {
+      "round": 31,
+      "owner_id": 242,
+      "flat_id": 77,
+      "institution": "Институт 6",
+      "bid": null,
+      "bidders": 0,
+      "price": null
+    },
+    {
+      "round": 32,
+      "owner_id": 211,
+      "flat_id": 8,
+      "institution": "Институт 10",
+      "bid": null,
+      "bidders": 0,
+      "price": null
+    },
+    {
+      "round": 33,
+      "owner_id": 66,
+      "flat_id": 122,
+      "institution": "Институт 7",
+      "bid": null,
+      "bidders": 0,
+      "price": null
+    },
+    {
+      "round": 34,
+      "owner_id": 196,
+      "flat_id": 87,
+      "institution": "Институт 6",
+      "bid": null,
+      "bidders": 0,
+      "price": null
+    },
+    {
+      "round": 35,
+      "owner_id": 238,
+      "flat_id": 172,
+      "institution": "Институт 4",
+      "bid": null,
+      "bidders": 0,
+      "price": null
+    },
+    {
+      "round": 36,
+      "owner_id": 90,
+      "flat_id": 127,
+      "institution": "Институт 5",
+      "bid": null,
+      "bidders": 0,
+      "price": null
+    },
+    {
+      "round": 37,
+      "owner_id": 183,
+      "flat_id": 192,
+      "institution": "Институт 1",
+      "bid": null,
+      "bidders": 0,
+      "price": null
+    },
+    {
+      "round": 38,
+      "owner_id": 186,
+      "flat_id": 177,
+      "institution": "Институт 5",
+      "bid": null,
+      "bidders": 0,
+      "price": null
+    },
+    {
+      "round": 39,
+      "owner_id": 190,
+      "flat_id": 132,
+      "institution": "Институт 6",
+      "bid": null,
+      "bidders": 0,
+      "price": null
+    },
+    {
+      "round": 40,
+      "owner_id": 17,
+      "flat_id": 61,
+      "institution": "Институт 12",
+      "bid": null,
+      "bidders": 0,
+      "price": null
+    },
+    {
+      "round": 41,
+      "owner_id": 151,
+      "flat_id": 224,
+      "institution": "Институт 1",
+      "bid": null,
+      "bidders": 0,
+      "price": null
+    },
+    {
+      "round": 42,
+      "owner_id": 154,
+      "flat_id": 206,
+      "institution": "Институт 10",
+      "bid": null,
+      "bidders": 0,
+      "price": null
+    },
+    {
+      "round": 43,
+      "owner_id": 156,
+      "flat_id": 63,
+      "institution": "Институт 1",
+      "bid": null,
+      "bidders": 0,
+      "price": null
+    },
+    {
+      "round": 44,
+      "owner_id": 180,
+      "flat_id": 182,
+      "institution": "Институт 11",
+      "bid": null,
+      "bidders": 0,
+      "price": null
+    },
+    {
+      "round": 45,
+      "owner_id": 184,
+      "flat_id": 185,
+      "institution": "Институт 1",
+      "bid": null,
+      "bidders": 0,
+      "price": null
+    },
+    {
+      "round": 46,
+      "owner_id": 218,
+      "flat_id": 147,
+      "institution": "Институт 10",
+      "bid": null,
+      "bidders": 0,
+      "price": null
+    },
+    {
+      "round": 47,
+      "owner_id": 244,
+      "flat_id": 33,
+      "institution": "Институт 7",
+      "bid": null,
+      "bidders": 0,
+      "price": null
+    },
+    {
+      "round": 48,
+      "owner_id": 84,
+      "flat_id": 137,
+      "institution": "Институт 11",
+      "bid": null,
+      "bidders": 0,
+      "price": null
+    },
+    {
+      "round": 49,
+      "owner_id": 107,
+      "flat_id": 197,
+      "institution": "Институт 6",
+      "bid": null,
+      "bidders": 0,
+      "price": null
+    },
+    {
+      "round": 50,
+      "owner_id": 166,
+      "flat_id": 142,
+      "institution": "Институт 9",
+      "bid": null,
+      "bidders": 0,
+      "price": null
+    },
+    {
+      "round": 51,
+      "owner_id": 185,
+      "flat_id": 242,
+      "institution": "Институт 8",
+      "bid": null,
+      "bidders": 0,
+      "price": null
+    },
+    {
+      "round": 52,
+      "owner_id": 51,
+      "flat_id": 23,
+      "institution": "Институт 1",
+      "bid": null,
+      "bidders": 0,
+      "price": null
+    },
+    {
+      "round": 53,
+      "owner_id": 172,
+      "flat_id": 116,
+      "institution": "Институт 1",
+      "bid": null,
+      "bidders": 0,
+      "price": null
+    },
+    {
+      "round": 54,
+      "owner_id": 85,
+      "flat_id": 92,
+      "institution": "Институт 9",
+      "bid": null,
+      "bidders": 0,
+      "price": null
+    },
+    {
+      "round": 55,
+      "owner_id": 95,
+      "flat_id": 187,
+      "institution": "Институт 11",
+      "bid": null,
+      "bidders": 0,
+      "price": null
+    },
+    {
+      "round": 56,
+      "owner_id": 80,
+      "flat_id": 60,
+      "institution": "Институт 12",
+      "bid": null,
+      "bidders": 0,
+      "price": null
+    },
+    {
+      "round": 57,
+      "owner_id": 122,
+      "flat_id": 15,
+      "institution": "Институт 12",
+      "bid": null,
+      "bidders": 0,
+      "price": null
+    },
+    {
+      "round": 58,
+      "owner_id": 137,
+      "flat_id": 38,
+      "institution": "Институт 11",
+      "bid": null,
+      "bidders": 0,
+      "price": null
+    },
+    {
+      "round": 59,
+      "owner_id": 50,
+      "flat_id": 117,
+      "institution": "Институт 11",
+      "bid": null,
+      "bidders": 0,
+      "price": null
+    },
+    {
+      "round": 60,
+      "owner_id": 55,
+      "flat_id": 97,
+      "institution": "Институт 3",
+      "bid": null,
+      "bidders": 0,
+      "price": null
+    },
+    {
+      "round": 61,
+      "owner_id": 86,
+      "flat_id": 40,
+      "institution": "Институт 11",
+      "bid": null,
+      "bidders": 0,
+      "price": null
+    },
+    {
+      "round": 62,
+      "owner_id": 139,
+      "flat_id": 58,
+      "institution": "Институт 9",
+      "bid": null,
+      "bidders": 0,
+      "price": null
+    },
+    {
+      "round": 63,
+      "owner_id": 169,
+      "flat_id": 30,
+      "institution": "Институт 9",
+      "bid": null,
+      "bidders": 0,
+      "price": null
+    },
+    {
+      "round": 64,
+      "owner_id": 176,
+      "flat_id": 35,
+      "institution": "Институт 9",
+      "bid": null,
+      "bidders": 0,
+      "price": null
+    },
+    {
+      "round": 65,
+      "owner_id": 199,
+      "flat_id": 111,
+      "institution": "Институт 12",
+      "bid": null,
+      "bidders": 0,
+      "price": null
+    },
+    {
+      "round": 66,
+      "owner_id": 208,
+      "flat_id": 167,
+      "institution": "Институт 12",
+      "bid": null,
+      "bidders": 0,
+      "price": null
+    },
+    {
+      "round": 67,
+      "owner_id": 33,
+      "flat_id": 66,
+      "institution": "Институт 1",
+      "bid": null,
+      "bidders": 0,
+      "price": null
+    },
+    {
+      "round": 68,
+      "owner_id": 124,
+      "flat_id": 5,
+      "institution": "Институт 6",
+      "bid": null,
+      "bidders": 0,
+      "price": null
+    },
+    {
+      "round": 69,
+      "owner_id": 128,
+      "flat_id": 141,
+      "institution": "Институт 5",
+      "bid": null,
+      "bidders": 0,
+      "price": null
+    },
+    {
+      "round": 70,
+      "owner_id": 201,
+      "flat_id": 11,
+      "institution": "Институт 9",
+      "bid": null,
+      "bidders": 0,
+      "price": null
+    },
+    {
+      "round": 71,
+      "owner_id": 31,
+      "flat_id": 107,
+      "institution": "Институт 12",
+      "bid": null,
+      "bidders": 0,
+      "price": null
+    },
+    {
+      "round": 72,
+      "owner_id": 67,
+      "flat_id": 152,
+      "institution": "Институт 2",
+      "bid": null,
+      "bidders": 0,
+      "price": null
+    },
+    {
+      "round": 73,
+      "owner_id": 81,
+      "flat_id": 157,
+      "institution": "Институт 11",
+      "bid": null,
+      "bidders": 0,
+      "price": null
+    },
+    {
+      "round": 74,
+      "owner_id": 177,
+      "flat_id": 162,
+      "institution": "Институт 6",
+      "bid": null,
+      "bidders": 0,
+      "price": null
+    },
+    {
+      "round": 75,
+      "owner_id": 179,
+      "flat_id": 277,
+      "institution": "Институт 1",
+      "bid": null,
+      "bidders": 0,
+      "price": null
+    },
+    {
+      "round": 76,
+      "owner_id": 209,
+      "flat_id": 202,
+      "institution": "Институт 11",
+      "bid": null,
+      "bidders": 0,
+      "price": null
+    },
+    {
+      "round": 77,
+      "owner_id": 216,
+      "flat_id": 207,
+      "institution": "Институт 11",
+      "bid": null,
+      "bidders": 0,
+      "price": null
+    },
+    {
+      "round": 78,
+      "owner_id": 223,
+      "flat_id": 212,
+      "institution": "Институт 4",
+      "bid": null,
+      "bidders": 0,
+      "price": null
+    },
+    {
+      "round": 79,
+      "owner_id": 252,
+      "flat_id": 222,
+      "institution": "Институт 9",
+      "bid": null,
+      "bidders": 0,
+      "price": null
+    },
+    {
+      "round": 80,
+      "owner_id": 41,
+      "flat_id": 247,
+      "institution": "Институт 1",
+      "bid": null,
+      "bidders": 0,
+      "price": null
+    },
+    {
+      "round": 81,
+      "owner_id": 94,
+      "flat_id": 227,
+      "institution": "Институт 4",
+      "bid": null,
+      "bidders": 0,
+      "price": null
+    },
+    {
+      "round": 82,
+      "owner_id": 140,
+      "flat_id": 232,
+      "institution": "Институт 4",
+      "bid": null,
+      "bidders": 0,
+      "price": null
+    },
+    {
+      "round": 83,
+      "owner_id": 62,
+      "flat_id": 41,
+      "institution": "Институт 9",
+      "bid": null,
+      "bidders": 0,
+      "price": null
+    },
+    {
+      "round": 84,
+      "owner_id": 131,
+      "flat_id": 26,
+      "institution": "Институт 1",
+      "bid": null,
+      "bidders": 0,
+      "price": null
+    },
+    {
+      "round": 85,
+      "owner_id": 146,
+      "flat_id": 19,
+      "institution": "Институт 1",
+      "bid": null,
+      "bidders": 0,
+      "price": null
+    },
+    {
+      "round": 86,
+      "owner_id": 9,
+      "flat_id": 55,
+      "institution": "Институт 9",
+      "bid": null,
+      "bidders": 0,
+      "price": null
+    },
+    {
+      "round": 87,
+      "owner_id": 20,
+      "flat_id": 113,
+      "institution": "Институт 11",
+      "bid": null,
+      "bidders": 0,
+      "price": null
+    },
+    {
+      "round": 88,
+      "owner_id": 60,
+      "flat_id": 68,
+      "institution": "Институт 12",
+      "bid": null,
+      "bidders": 0,
+      "price": null
+    },
+    {
+      "round": 89,
+      "owner_id": 103,
+      "flat_id": 13,
+      "institution": "Институт 12",
+      "bid": null,
+      "bidders": 0,
+      "price": null
+    },
+    {
+      "round": 90,
+      "owner_id": 116,
+      "flat_id": 71,
+      "institution": "Институт 7",
+      "bid": null,
+      "bidders": 0,
+      "price": null
+    },
+    {
+      "round": 91,
+      "owner_id": 120,
+      "flat_id": 118,
+      "institution": "Институт 10",
+      "bid": null,
+      "bidders": 0,
+      "price": null
+    },
+    {
+      "round": 92,
+      "owner_id": 125,
+      "flat_id": 16,
+      "institution": "Институт 4",
+      "bid": null,
+      "bidders": 0,
+      "price": null
+    },
+    {
+      "round": 93,
+      "owner_id": 160,
+      "flat_id": 73,
+      "institution": "Институт 11",
+      "bid": null,
+      "bidders": 0,
+      "price": null
+    },
+    {
+      "round": 94,
+      "owner_id": 195,
+      "flat_id": 59,
+      "institution": "Институт 6",
+      "bid": null,
+      "bidders": 0,
+      "price": null
+    },
+    {
+      "round": 95,
+      "owner_id": 200,
+      "flat_id": 168,
+      "institution": "Институт 4",
+      "bid": null,
+      "bidders": 0,
+      "price": null
+    },
+    {
+      "round": 96,
+      "owner_id": 205,
+      "flat_id": 165,
+      "institution": "Институт 1",
+      "bid": null,
+      "bidders": 0,
+      "price": null
+    },
+    {
+      "round": 97,
+      "owner_id": 234,
+      "flat_id": 64,
+      "institution": "Институт 11",
+      "bid": null,
+      "bidders": 0,
+      "price": null
+    },
+    {
+      "round": 98,
+      "owner_id": 237,
+      "flat_id": 0,
+      "institution": "Институт 12",
+      "bid": null,
+      "bidders": 0,
+      "price": null
+    },
+    {
+      "round": 99,
+      "owner_id": 241,
+      "flat_id": 76,
+      "institution": "Институт 12",
+      "bid": null,
+      "bidders": 0,
+      "price": null
+    },
+    {
+      "round": 100,
+      "owner_id": 250,
+      "flat_id": 78,
+      "institution": "Институт 4",
+      "bid": null,
+      "bidders": 0,
+      "price": null
+    },
+    {
+      "round": 101,
+      "owner_id": 30,
+      "flat_id": 28,
+      "institution": "Институт 12",
+      "bid": null,
+      "bidders": 0,
+      "price": null
+    },
+    {
+      "round": 102,
+      "owner_id": 254,
+      "flat_id": 20,
+      "institution": "Институт 7",
+      "bid": null,
+      "bidders": 0,
+      "price": null
+    },
+    {
+      "round": 103,
+      "owner_id": 16,
+      "flat_id": 217,
+      "institution": "Институт 3",
+      "bid": null,
+      "bidders": 0,
+      "price": null
+    },
+    {
+      "round": 104,
+      "owner_id": 36,
+      "flat_id": 237,
+      "institution": "Институт 12",
+      "bid": null,
+      "bidders": 0,
+      "price": null
+    },
+    {
+      "round": 105,
+      "owner_id": 42,
+      "flat_id": 252,
+      "institution": "Институт 10",
+      "bid": null,
+      "bidders": 0,
+      "price": null
+    },
+    {
+      "round": 106,
+      "owner_id": 45,
+      "flat_id": 257,
+      "institution": "Институт 6",
+      "bid": null,
+      "bidders": 0,
+      "price": null
+    },
+    {
+      "round": 107,
+      "owner_id": 54,
+      "flat_id": 262,
+      "institution": "Институт 7",
+      "bid": null,
+      "bidders": 0,
+      "price": null
+    },
+    {
+      "round": 108,
+      "owner_id": 89,
+      "flat_id": 267,
+      "institution": "Институт 5",
+      "bid": null,
+      "bidders": 0,
+      "price": null
+    },
+    {
+      "round": 109,
+      "owner_id": 123,
+      "flat_id": 272,
+      "institution": "Институт 10",
+      "bid": null,
+      "bidders": 0,
+      "price": null
+    },
+    {
+      "round": 110,
+      "owner_id": 178,
+      "flat_id": 282,
+      "institution": "Институт 1",
+      "bid": null,
+      "bidders": 0,
+      "price": null
+    },
+    {
+      "round": 111,
+      "owner_id": 222,
+      "flat_id": 287,
+      "institution": "Институт 3",
+      "bid": null,
+      "bidders": 0,
+      "price": null
+    },
+    {
+      "round": 112,
+      "owner_id": 226,
+      "flat_id": 292,
+      "institution": "Институт 6",
+      "bid": null,
+      "bidders": 0,
+      "price": null
+    },
+    {
+      "round": 113,
+      "owner_id": 229,
+      "flat_id": 297,
+      "institution": "Институт 9",
+      "bid": null,
+      "bidders": 0,
+      "price": null
+    },
+    {
+      "round": 114,
+      "owner_id": 248,
+      "flat_id": 302,
+      "institution": "Институт 1",
+      "bid": null,
+      "bidders": 0,
+      "price": null
+    },
+    {
+      "round": 115,
+      "owner_id": 19,
+      "flat_id": 18,
+      "institution": "Институт 3",
+      "bid": null,
+      "bidders": 0,
+      "price": null
+    },
+    {
+      "round": 116,
+      "owner_id": 23,
+      "flat_id": 43,
+      "institution": "Институт 4",
+      "bid": null,
+      "bidders": 0,
+      "price": null
+    },
+    {
+      "round": 117,
+      "owner_id": 52,
+      "flat_id": 46,
+      "institution": "Институт 1",
+      "bid": null,
+      "bidders": 0,
+      "price": null
+    },
+    {
+      "round": 118,
+      "owner_id": 91,
+      "flat_id": 48,
+      "institution": "Институт 4",
+      "bid": null,
+      "bidders": 0,
+      "price": null
+    },
+    {
+      "round": 119,
+      "owner_id": 118,
+      "flat_id": 51,
+      "institution": "Институт 11",
+      "bid": null,
+      "bidders": 0,
+      "price": null
+    },
+    {
+      "round": 120,
+      "owner_id": 158,
+      "flat_id": 4,
+      "institution": "Институт 9",
+      "bid": null,
+      "bidders": 0,
+      "price": null
+    },
+    {
+      "round": 121,
+      "owner_id": 192,
+      "flat_id": 53,
+      "institution": "Институт 4",
+      "bid": null,
+      "bidders": 0,
+      "price": null
+    },
+    {
+      "round": 122,
+      "owner_id": 224,
+      "flat_id": 9,
+      "institution": "Институт 1",
+      "bid": null,
+      "bidders": 0,
+      "price": null
+    },
+    {
+      "round": 123,
+      "owner_id": 251,
+      "flat_id": 83,
+      "institution": "Институт 5",
+      "bid": null,
+      "bidders": 0,
+      "price": null
+    },
+    {
+      "round": 124,
+      "owner_id": 101,
+      "flat_id": 352,
+      "institution": "Институт 11",
+      "bid": null,
+      "bidders": 0,
+      "price": null
+    },
+    {
+      "round": 125,
+      "owner_id": 240,
+      "flat_id": 178,
+      "institution": "Институт 8",
+      "bid": null,
+      "bidders": 0,
+      "price": null
+    },
+    {
+      "round": 126,
+      "owner_id": 32,
+      "flat_id": 322,
+      "institution": "Институт 9",
+      "bid": null,
+      "bidders": 0,
+      "price": null
+    },
+    {
+      "round": 127,
+      "owner_id": 163,
+      "flat_id": 337,
+      "institution": "Институт 5",
+      "bid": null,
+      "bidders": 0,
+      "price": null
+    },
+    {
+      "round": 128,
+      "owner_id": 174,
+      "flat_id": 307,
+      "institution": "Институт 1",
+      "bid": null,
+      "bidders": 0,
+      "price": null
+    },
+    {
+      "round": 129,
+      "owner_id": 235,
+      "flat_id": 312,
+      "institution": "Институт 1",
+      "bid": null,
+      "bidders": 0,
+      "price": null
+    },
+    {
+      "round": 130,
+      "owner_id": 236,
+      "flat_id": 145,
+      "institution": "Институт 9",
+      "bid": null,
+      "bidders": 0,
+      "price": null
+    },
+    {
+      "round": 131,
+      "owner_id": 14,
+      "flat_id": 181,
+      "institution": "Институт 8",
+      "bid": null,
+      "bidders": 0,
+      "price": null
+    },
+    {
+      "round": 132,
+      "owner_id": 228,
+      "flat_id": 10,
+      "institution": "Институт 4",
+      "bid": null,
+      "bidders": 0,
+      "price": null
+    },
+    {
+      "round": 133,
+      "owner_id": 243,
+      "flat_id": 80,
+      "institution": "Институт 7",
+      "bid": null,
+      "bidders": 0,
+      "price": null
+    },
+    {
+      "round": 134,
+      "owner_id": 230,
+      "flat_id": 171,
+      "institution": "Институт 9",
+      "bid": null,
+      "bidders": 0,
+      "price": null
+    },
+    {
+      "round": 135,
+      "owner_id": 24,
+      "flat_id": 183,
+      "institution": "Институт 8",
+      "bid": null,
+      "bidders": 0,
+      "price": null
+    },
+    {
+      "round": 136,
+      "owner_id": 21,
+      "flat_id": 332,
+      "institution": "Институт 7",
+      "bid": null,
+      "bidders": 0,
+      "price": null
+    },
+    {
+      "round": 137,
+      "owner_id": 39,
+      "flat_id": 317,
+      "institution": "Институт 2",
+      "bid": null,
+      "bidders": 0,
+      "price": null
+    },
+    {
+      "round": 138,
+      "owner_id": 74,
+      "flat_id": 327,
+      "institution": "Институт 11",
+      "bid": null,
+      "bidders": 0,
+      "price": null
+    },
+    {
+      "round": 139,
+      "owner_id": 34,
+      "flat_id": 357,
+      "institution": "Институт 9",
+      "bid": null,
+      "bidders": 0,
+      "price": null
+    },
+    {
+      "round": 140,
+      "owner_id": 133,
+      "flat_id": 342,
+      "institution": "Институт 9",
+      "bid": null,
+      "bidders": 0,
+      "price": null
+    },
+    {
+      "round": 141,
+      "owner_id": 173,
+      "flat_id": 126,
+      "institution": "Институт 7",
+      "bid": null,
+      "bidders": 0,
+      "price": null
+    },
+    {
+      "round": 142,
+      "owner_id": 194,
+      "flat_id": 24,
+      "institution": "Институт 8",
+      "bid": null,
+      "bidders": 0,
+      "price": null
+    },
+    {
+      "round": 143,
+      "owner_id": 207,
+      "flat_id": 86,
+      "institution": "Институт 1",
+      "bid": null,
+      "bidders": 0,
+      "price": null
+    },
+    {
+      "round": 144,
+      "owner_id": 1,
+      "flat_id": 88,
+      "institution": "Институт 1",
+      "bid": null,
+      "bidders": 0,
+      "price": null
+    },
+    {
+      "round": 145,
+      "owner_id": 3,
+      "flat_id": 121,
+      "institution": "Институт 4",
+      "bid": null,
+      "bidders": 0,
+      "price": null
+    },
+    {
+      "round": 146,
+      "owner_id": 26,
+      "flat_id": 91,
+      "institution": "Институт 4",
+      "bid": null,
+      "bidders": 0,
+      "price": null
+    },
+    {
+      "round": 147,
+      "owner_id": 96,
+      "flat_id": 93,
+      "institution": "Институт 1",
+      "bid": null,
+      "bidders": 0,
+      "price": null
+    },
+    {
+      "round": 148,
+      "owner_id": 106,
+      "flat_id": 14,
+      "institution": "Институт 6",
+      "bid": null,
+      "bidders": 0,
+      "price": null
+    },
+    {
+      "round": 149,
+      "owner_id": 112,
+      "flat_id": 114,
+      "institution": "Институт 9",
+      "bid": null,
+      "bidders": 0,
+      "price": null
+    },
+    {
+      "round": 150,
+      "owner_id": 113,
+      "flat_id": 96,
+      "institution": "Институт 12",
+      "bid": null,
+      "bidders": 0,
+      "price": null
+    },
+    {
+      "round": 151,
+      "owner_id": 126,
+      "flat_id": 115,
+      "institution": "Институт 9",
+      "bid": null,
+      "bidders": 0,
+      "price": null
+    },
+    {
+      "round": 152,
+      "owner_id": 129,
+      "flat_id": 123,
+      "institution": "Институт 7",
+      "bid": null,
+      "bidders": 0,
+      "price": null
+    },
+    {
+      "round": 153,
+      "owner_id": 135,
+      "flat_id": 119,
+      "institution": "Институт 11",
+      "bid": null,
+      "bidders": 0,
+      "price": null
+    },
+    {
+      "round": 154,
+      "owner_id": 155,
+      "flat_id": 128,
+      "institution": "Институт 10",
+      "bid": null,
+      "bidders": 0,
+      "price": null
+    },
+    {
+      "round": 155,
+      "owner_id": 164,
+      "flat_id": 131,
+      "institution": "Институт 10",
+      "bid": null,
+      "bidders": 0,
+      "price": null
+    },
+    {
+      "round": 156,
+      "owner_id": 171,
+      "flat_id": 25,
+      "institution": "Институт 12",
+      "bid": null,
+      "bidders": 0,
+      "price": null
+    },
+    {
+      "round": 157,
+      "owner_id": 227,
+      "flat_id": 29,
+      "institution": "Институт 9",
+      "bid": null,
+      "bidders": 0,
+      "price": null
+    },
+    {
+      "round": 158,
+      "owner_id": 2,
+      "flat_id": 34,
+      "institution": "Институт 6",
+      "bid": null,
+      "bidders": 0,
+      "price": null
+    },
+    {
+      "round": 159,
+      "owner_id": 6,
+      "flat_id": 347,
+      "institution": "Институт 11",
+      "bid": null,
+      "bidders": 0,
+      "price": null
+    },
+    {
+      "round": 160,
+      "owner_id": 44,
+      "flat_id": 362,
+      "institution": "Институт 4",
+      "bid": null,
+      "bidders": 0,
+      "price": null
+    },
+    {
+      "round": 161,
+      "owner_id": 78,
+      "flat_id": 367,
+      "institution": "Институт 7",
+      "bid": null,
+      "bidders": 0,
+      "price": null
+    },
+    {
+      "round": 162,
+      "owner_id": 100,
+      "flat_id": 372,
+      "institution": "Институт 1",
+      "bid": null,
+      "bidders": 0,
+      "price": null
+    },
+    {
+      "round": 163,
+      "owner_id": 132,
+      "flat_id": 377,
+      "institution": "Институт 4",
+      "bid": null,
+      "bidders": 0,
+      "price": null
+    },
+    {
+      "round": 164,
+      "owner_id": 153,
+      "flat_id": 382,
+      "institution": "Институт 4",
+      "bid": null,
+      "bidders": 0,
+      "price": null
+    },
+    {
+      "round": 165,
+      "owner_id": 15,
+      "flat_id": 98,
+      "institution": "Институт 7",
+      "bid": null,
+      "bidders": 0,
+      "price": null
+    },
+    {
+      "round": 166,
+      "owner_id": 57,
+      "flat_id": 101,
+      "institution": "Институт 6",
+      "bid": null,
+      "bidders": 0,
+      "price": null
+    },
+    {
+      "round": 167,
+      "owner_id": 68,
+      "flat_id": 103,
+      "institution": "Институт 6",
+      "bid": null,
+      "bidders": 0,
+      "price": null
+    },
+    {
+      "round": 168,
+      "owner_id": 104,
+      "flat_id": 106,
+      "institution": "Институт 1",
+      "bid": null,
+      "bidders": 0,
+      "price": null
+    },
+    {
+      "round": 169,
+      "owner_id": 130,
+      "flat_id": 108,
+      "institution": "Институт 9",
+      "bid": null,
+      "bidders": 0,
+      "price": null
+    },
+    {
+      "round": 170,
+      "owner_id": 147,
+      "flat_id": 133,
+      "institution": "Институт 11",
+      "bid": null,
+      "bidders": 0,
+      "price": null
+    },
+    {
+      "round": 171,
+      "owner_id": 217,
+      "flat_id": 173,
+      "institution": "Институт 5",
+      "bid": null,
+      "bidders": 0,
+      "price": null
+    },
+    {
+      "round": 172,
+      "owner_id": 247,
+      "flat_id": 291,
+      "institution": "Институт 7",
+      "bid": null,
+      "bidders": 0,
+      "price": null
+    },
+    {
+      "round": 173,
+      "owner_id": 48,
+      "flat_id": 306,
+      "institution": "Институт 4",
+      "bid": null,
+      "bidders": 0,
+      "price": null
+    },
+    {
+      "round": 174,
+      "owner_id": 98,
+      "flat_id": 44,
+      "institution": "Институт 9",
+      "bid": null,
+      "bidders": 0,
+      "price": null
+    },
+    {
+      "round": 175,
+      "owner_id": 198,
+      "flat_id": 151,
+      "institution": "Институт 2",
+      "bid": null,
+      "bidders": 0,
+      "price": null
+    },
+    {
+      "round": 176,
+      "owner_id": 4,
+      "flat_id": 186,
+      "institution": "Институт 9",
+      "bid": null,
+      "bidders": 0,
+      "price": null
+    },
+    {
+      "round": 177,
+      "owner_id": 29,
+      "flat_id": 188,
+      "institution": "Институт 4",
+      "bid": null,
+      "bidders": 0,
+      "price": null
+    },
+    {
+      "round": 178,
+      "owner_id": 170,
+      "flat_id": 169,
+      "institution": "Институт 1",
+      "bid": null,
+      "bidders": 0,
+      "price": null
+    },
+    {
+      "round": 179,
+      "owner_id": 255,
+      "flat_id": 39,
+      "institution": "Институт 11",
+      "bid": null,
+      "bidders": 0,
+      "price": null
+    },
+    {
+      "round": 180,
+      "owner_id": 232,
+      "flat_id": 143,
+      "institution": "Институт 1",
+      "bid": null,
+      "bidders": 0,
+      "price": null
+    },
+    {
+      "round": 181,
+      "owner_id": 249,
+      "flat_id": 45,
+      "institution": "Институт 11",
+      "bid": null,
+      "bidders": 0,
+      "price": null
+    },
+    {
+      "round": 182,
+      "owner_id": 142,
+      "flat_id": 136,
+      "institution": "Институт 9",
+      "bid": null,
+      "bidders": 0,
+      "price": null
+    },
+    {
+      "round": 183,
+      "owner_id": 10,
+      "flat_id": 138,
+      "institution": "Институт 8",
+      "bid": null,
+      "bidders": 0,
+      "price": null
+    },
+    {
+      "round": 184,
+      "owner_id": 18,
+      "flat_id": 65,
+      "institution": "Институт 10",
+      "bid": null,
+      "bidders": 0,
+      "price": null
+    },
+    {
+      "round": 185,
+      "owner_id": 27,
+      "flat_id": 49,
+      "institution": "Институт 1",
+      "bid": null,
+      "bidders": 0,
+      "price": null
+    },
+    {
+      "round": 186,
+      "owner_id": 37,
+      "flat_id": 146,
+      "institution": "Институт 9",
+      "bid": null,
+      "bidders": 0,
+      "price": null
+    },
+    {
+      "round": 187,
+      "owner_id": 46,
+      "flat_id": 120,
+      "institution": "Институт 12",
+      "bid": null,
+      "bidders": 0,
+      "price": null
+    },
+    {
+      "round": 188,
+      "owner_id": 49,
+      "flat_id": 170,
+      "institution": "Институт 4",
+      "bid": null,
+      "bidders": 0,
+      "price": null
+    },
+    {
+      "round": 189,
+      "owner_id": 61,
+      "flat_id": 191,
+      "institution": "Институт 1",
+      "bid": null,
+      "bidders": 0,
+      "price": null
+    },
+    {
+      "round": 190,
+      "owner_id": 65,
+      "flat_id": 148,
+      "institution": "Институт 12",
+      "bid": null,
+      "bidders": 0,
+      "price": null
+    },
+    {
+      "round": 191,
+      "owner_id": 69,
+      "flat_id": 153,
+      "institution": "Институт 9",
+      "bid": null,
+      "bidders": 0,
+      "price": null
+    },
+    {
+      "round": 192,
+      "owner_id": 75,
+      "flat_id": 50,
+      "institution": "Институт 5",
+      "bid": null,
+      "bidders": 0,
+      "price": null
+    },
+    {
+      "round": 193,
+      "owner_id": 82,
+      "flat_id": 124,
+      "institution": "Институт 5",
+      "bid": null,
+      "bidders": 0,
+      "price": null
+    },
+    {
+      "round": 194,
+      "owner_id": 83,
+      "flat_id": 174,
+      "institution": "Институт 6",
+      "bid": null,
+      "bidders": 0,
+      "price": null
+    },
+    {
+      "round": 195,
+      "owner_id": 102,
+      "flat_id": 125,
+      "institution": "Институт 9",
+      "bid": null,
+      "bidders": 0,
+      "price": null
+    },
+    {
+      "round": 196,
+      "owner_id": 105,
+      "flat_id": 69,
+      "institution": "Институт 1",
+      "bid": null,
+      "bidders": 0,
+      "price": null
+    },
+    {
+      "round": 197,
+      "owner_id": 109,
+      "flat_id": 156,
+      "institution": "Институт 1",
+      "bid": null,
+      "bidders": 0,
+      "price": null
+    },
+    {
+      "round": 198,
+      "owner_id": 127,
+      "flat_id": 221,
+      "institution": "Институт 9",
+      "bid": null,
+      "bidders": 0,
+      "price": null
+    },
+    {
+      "round": 199,
+      "owner_id": 141,
+      "flat_id": 70,
+      "institution": "Институт 9",
+      "bid": null,
+      "bidders": 0,
+      "price": null
+    },
+    {
+      "round": 200,
+      "owner_id": 143,
+      "flat_id": 129,
+      "institution": "Институт 6",
+      "bid": null,
+      "bidders": 0,
+      "price": null
+    },
+    {
+      "round": 201,
+      "owner_id": 148,
+      "flat_id": 54,
+      "institution": "Институт 4",
+      "bid": null,
+      "bidders": 0,
+      "price": null
+    },
+    {
+      "round": 202,
+      "owner_id": 152,
+      "flat_id": 193,
+      "institution": "Институт 12",
+      "bid": null,
+      "bidders": 0,
+      "price": null
+    },
+    {
+      "round": 203,
+      "owner_id": 162,
+      "flat_id": 74,
+      "institution": "Институт 1",
+      "bid": null,
+      "bidders": 0,
+      "price": null
+    },
+    {
+      "round": 204,
+      "owner_id": 191,
+      "flat_id": 175,
+      "institution": "Институт 12",
+      "bid": null,
+      "bidders": 0,
+      "price": null
+    },
+    {
+      "round": 205,
+      "owner_id": 210,
+      "flat_id": 158,
+      "institution": "Институт 5",
+      "bid": null,
+      "bidders": 0,
+      "price": null
+    },
+    {
+      "round": 206,
+      "owner_id": 231,
+      "flat_id": 196,
+      "institution": "Институт 1",
+      "bid": null,
+      "bidders": 0,
+      "price": null
+    },
+    {
+      "round": 207,
+      "owner_id": 246,
+      "flat_id": 223,
+      "institution": "Институт 12",
+      "bid": null,
+      "bidders": 0,
+      "price": null
+    },
+    {
+      "round": 208,
+      "owner_id": 73,
+      "flat_id": 226,
+      "institution": "Институт 8",
+      "bid": null,
+      "bidders": 0,
+      "price": null
+    },
+    {
+      "round": 209,
+      "owner_id": 189,
+      "flat_id": 228,
+      "institution": "Институт 2",
+      "bid": null,
+      "bidders": 0,
+      "price": null
+    },
+    {
+      "round": 210,
+      "owner_id": 239,
+      "flat_id": 231,
+      "institution": "Институт 6",
+      "bid": null,
+      "bidders": 0,
+      "price": null
+    },
+    {
+      "round": 211,
+      "owner_id": 245,
+      "flat_id": 198,
+      "institution": "Институт 9",
+      "bid": null,
+      "bidders": 0,
+      "price": null
+    },
+    {
+      "round": 212,
+      "owner_id": 63,
+      "flat_id": 161,
+      "institution": "Институт 9",
+      "bid": null,
+      "bidders": 0,
+      "price": null
+    },
+    {
+      "round": 213,
+      "owner_id": 64,
+      "flat_id": 163,
+      "institution": "Институт 9",
+      "bid": null,
+      "bidders": 0,
+      "price": null
+    },
+    {
+      "round": 214,
+      "owner_id": 70,
+      "flat_id": 201,
+      "institution": "Институт 11",
+      "bid": null,
+      "bidders": 0,
+      "price": null
+    },
+    {
+      "round": 215,
+      "owner_id": 72,
+      "flat_id": 75,
+      "institution": "Институт 11",
+      "bid": null,
+      "bidders": 0,
+      "price": null
+    },
+    {
+      "round": 216,
+      "owner_id": 114,
+      "flat_id": 203,
+      "institution": "Институт 4",
+      "bid": null,
+      "bidders": 0,
+      "price": null
+    },
+    {
+      "round": 217,
+      "owner_id": 150,
+      "flat_id": 208,
+      "institution": "Институт 8",
+      "bid": null,
+      "bidders": 0,
+      "price": null
+    },
+    {
+      "round": 218,
+      "owner_id": 161,
+      "flat_id": 79,
+      "institution": "Институт 11",
+      "bid": null,
+      "bidders": 0,
+      "price": null
+    },
+    {
+      "round": 219,
+      "owner_id": 175,
+      "flat_id": 211,
+      "institution": "Институт 11",
+      "bid": null,
+      "bidders": 0,
+      "price": null
+    },
+    {
+      "round": 220,
+      "owner_id": 213,
+      "flat_id": 84,
+      "institution": "Институт 6",
+      "bid": null,
+      "bidders": 0,
+      "price": null
+    },
+    {
+      "round": 221,
+      "owner_id": 220,
+      "flat_id": 213,
+      "institution": "Институт 12",
+      "bid": null,
+      "bidders": 0,
+      "price": null
+    },
+    {
+      "round": 222,
+      "owner_id": 253,
+      "flat_id": 216,
+      "institution": "Институт 12",
+      "bid": null,
+      "bidders": 0,
+      "price": null
+    }
+  ],
+  "stop_reason": "no_eligible_bids",
+  "assigned": 222,
+  "unassigned": 34,
+  "priority": 177.5,
+  "quota_deviation": 12400.0,
+  "quota_penalty": 12.4,
+  "violations": 0,
+  "objective": 165.1,
+  "bid_evaluations": 0,
+  "objective_evaluations": 1,
+  "elapsed_seconds": 0.009666753001511097,
+  "institutions": [
+    {
+      "name": "Институт 1",
+      "quota_area": 3105.133267522211,
+      "spent_area": 2350,
+      "assigned": 34,
+      "commission_flats": 40
+    },
+    {
+      "name": "Институт 2",
+      "quota_area": 1306.0217176702863,
+      "spent_area": 303,
+      "assigned": 6,
+      "commission_flats": 17
+    },
+    {
+      "name": "Институт 3",
+      "quota_area": 1012.8331688055281,
+      "spent_area": 298,
+      "assigned": 6,
+      "commission_flats": 13
+    },
+    {
+      "name": "Институт 4",
+      "quota_area": 3451.6288252714708,
+      "spent_area": 1526,
+      "assigned": 24,
+      "commission_flats": 45
+    },
+    {
+      "name": "Институт 5",
+      "quota_area": 1865.7453109575517,
+      "spent_area": 717,
+      "assigned": 12,
+      "commission_flats": 24
+    },
+    {
+      "name": "Институт 6",
+      "quota_area": 1759.1312931885489,
+      "spent_area": 1244,
+      "assigned": 18,
+      "commission_flats": 23
+    },
+    {
+      "name": "Институт 7",
+      "quota_area": 1692.497532082922,
+      "spent_area": 989,
+      "assigned": 15,
+      "commission_flats": 22
+    },
+    {
+      "name": "Институт 8",
+      "quota_area": 1399.3089832181638,
+      "spent_area": 649,
+      "assigned": 10,
+      "commission_flats": 18
+    },
+    {
+      "name": "Институт 9",
+      "quota_area": 3438.3020730503454,
+      "spent_area": 2578,
+      "assigned": 37,
+      "commission_flats": 45
+    },
+    {
+      "name": "Институт 10",
+      "quota_area": 1279.3682132280355,
+      "spent_area": 550,
+      "assigned": 9,
+      "commission_flats": 17
+    },
+    {
+      "name": "Институт 11",
+      "quota_area": 3238.400789733465,
+      "spent_area": 1737,
+      "assigned": 27,
+      "commission_flats": 42
+    },
+    {
+      "name": "Институт 12",
+      "quota_area": 3451.6288252714708,
+      "spent_area": 1659,
+      "assigned": 24,
+      "commission_flats": 45
+    }
+  ]
+}

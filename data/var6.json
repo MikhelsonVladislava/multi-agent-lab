@@ -1,0 +1,7667 @@
+{
+  "seed": 42,
+  "fund_area": 29997,
+  "quota_area": 27000,
+  "flats": [
+    {
+      "id": 0,
+      "building": 1,
+      "floor": 2,
+      "column": 0,
+      "rooms": 3,
+      "area": 99
+    },
+    {
+      "id": 1,
+      "building": 1,
+      "floor": 2,
+      "column": 1,
+      "rooms": 2,
+      "area": 61
+    },
+    {
+      "id": 2,
+      "building": 1,
+      "floor": 2,
+      "column": 2,
+      "rooms": 1,
+      "area": 41
+    },
+    {
+      "id": 3,
+      "building": 1,
+      "floor": 2,
+      "column": 3,
+      "rooms": 2,
+      "area": 61
+    },
+    {
+      "id": 4,
+      "building": 1,
+      "floor": 2,
+      "column": 4,
+      "rooms": 3,
+      "area": 99
+    },
+    {
+      "id": 5,
+      "building": 1,
+      "floor": 3,
+      "column": 0,
+      "rooms": 3,
+      "area": 99
+    },
+    {
+      "id": 6,
+      "building": 1,
+      "floor": 3,
+      "column": 1,
+      "rooms": 2,
+      "area": 61
+    },
+    {
+      "id": 7,
+      "building": 1,
+      "floor": 3,
+      "column": 2,
+      "rooms": 1,
+      "area": 41
+    },
+    {
+      "id": 8,
+      "building": 1,
+      "floor": 3,
+      "column": 3,
+      "rooms": 2,
+      "area": 61
+    },
+    {
+      "id": 9,
+      "building": 1,
+      "floor": 3,
+      "column": 4,
+      "rooms": 3,
+      "area": 99
+    },
+    {
+      "id": 10,
+      "building": 1,
+      "floor": 4,
+      "column": 0,
+      "rooms": 3,
+      "area": 99
+    },
+    {
+      "id": 11,
+      "building": 1,
+      "floor": 4,
+      "column": 1,
+      "rooms": 2,
+      "area": 61
+    },
+    {
+      "id": 12,
+      "building": 1,
+      "floor": 4,
+      "column": 2,
+      "rooms": 1,
+      "area": 41
+    },
+    {
+      "id": 13,
+      "building": 1,
+      "floor": 4,
+      "column": 3,
+      "rooms": 2,
+      "area": 61
+    },
+    {
+      "id": 14,
+      "building": 1,
+      "floor": 4,
+      "column": 4,
+      "rooms": 3,
+      "area": 99
+    },
+    {
+      "id": 15,
+      "building": 1,
+      "floor": 5,
+      "column": 0,
+      "rooms": 3,
+      "area": 99
+    },
+    {
+      "id": 16,
+      "building": 1,
+      "floor": 5,
+      "column": 1,
+      "rooms": 2,
+      "area": 61
+    },
+    {
+      "id": 17,
+      "building": 1,
+      "floor": 5,
+      "column": 2,
+      "rooms": 1,
+      "area": 41
+    },
+    {
+      "id": 18,
+      "building": 1,
+      "floor": 5,
+      "column": 3,
+      "rooms": 2,
+      "area": 61
+    },
+    {
+      "id": 19,
+      "building": 1,
+      "floor": 5,
+      "column": 4,
+      "rooms": 3,
+      "area": 99
+    },
+    {
+      "id": 20,
+      "building": 1,
+      "floor": 6,
+      "column": 0,
+      "rooms": 3,
+      "area": 99
+    },
+    {
+      "id": 21,
+      "building": 1,
+      "floor": 6,
+      "column": 1,
+      "rooms": 2,
+      "area": 61
+    },
+    {
+      "id": 22,
+      "building": 1,
+      "floor": 6,
+      "column": 2,
+      "rooms": 1,
+      "area": 41
+    },
+    {
+      "id": 23,
+      "building": 1,
+      "floor": 6,
+      "column": 3,
+      "rooms": 2,
+      "area": 61
+    },
+    {
+      "id": 24,
+      "building": 1,
+      "floor": 6,
+      "column": 4,
+      "rooms": 3,
+      "area": 99
+    },
+    {
+      "id": 25,
+      "building": 1,
+      "floor": 7,
+      "column": 0,
+      "rooms": 3,
+      "area": 99
+    },
+    {
+      "id": 26,
+      "building": 1,
+      "floor": 7,
+      "column": 1,
+      "rooms": 2,
+      "area": 61
+    },
+    {
+      "id": 27,
+      "building": 1,
+      "floor": 7,
+      "column": 2,
+      "rooms": 1,
+      "area": 41
+    },
+    {
+      "id": 28,
+      "building": 1,
+      "floor": 7,
+      "column": 3,
+      "rooms": 2,
+      "area": 61
+    },
+    {
+      "id": 29,
+      "building": 1,
+      "floor": 7,
+      "column": 4,
+      "rooms": 3,
+      "area": 99
+    },
+    {
+      "id": 30,
+      "building": 1,
+      "floor": 8,
+      "column": 0,
+      "rooms": 3,
+      "area": 99
+    },
+    {
+      "id": 31,
+      "building": 1,
+      "floor": 8,
+      "column": 1,
+      "rooms": 2,
+      "area": 61
+    },
+    {
+      "id": 32,
+      "building": 1,
+      "floor": 8,
+      "column": 2,
+      "rooms": 1,
+      "area": 41
+    },
+    {
+      "id": 33,
+      "building": 1,
+      "floor": 8,
+      "column": 3,
+      "rooms": 2,
+      "area": 61
+    },
+    {
+      "id": 34,
+      "building": 1,
+      "floor": 8,
+      "column": 4,
+      "rooms": 3,
+      "area": 99
+    },
+    {
+      "id": 35,
+      "building": 1,
+      "floor": 9,
+      "column": 0,
+      "rooms": 3,
+      "area": 99
+    },
+    {
+      "id": 36,
+      "building": 1,
+      "floor": 9,
+      "column": 1,
+      "rooms": 2,
+      "area": 61
+    },
+    {
+      "id": 37,
+      "building": 1,
+      "floor": 9,
+      "column": 2,
+      "rooms": 1,
+      "area": 41
+    },
+    {
+      "id": 38,
+      "building": 1,
+      "floor": 9,
+      "column": 3,
+      "rooms": 2,
+      "area": 61
+    },
+    {
+      "id": 39,
+      "building": 1,
+      "floor": 9,
+      "column": 4,
+      "rooms": 3,
+      "area": 99
+    },
+    {
+      "id": 40,
+      "building": 1,
+      "floor": 10,
+      "column": 0,
+      "rooms": 3,
+      "area": 99
+    },
+    {
+      "id": 41,
+      "building": 1,
+      "floor": 10,
+      "column": 1,
+      "rooms": 2,
+      "area": 61
+    },
+    {
+      "id": 42,
+      "building": 1,
+      "floor": 10,
+      "column": 2,
+      "rooms": 1,
+      "area": 41
+    },
+    {
+      "id": 43,
+      "building": 1,
+      "floor": 10,
+      "column": 3,
+      "rooms": 2,
+      "area": 61
+    },
+    {
+      "id": 44,
+      "building": 1,
+      "floor": 10,
+      "column": 4,
+      "rooms": 3,
+      "area": 99
+    },
+    {
+      "id": 45,
+      "building": 1,
+      "floor": 11,
+      "column": 0,
+      "rooms": 3,
+      "area": 99
+    },
+    {
+      "id": 46,
+      "building": 1,
+      "floor": 11,
+      "column": 1,
+      "rooms": 2,
+      "area": 61
+    },
+    {
+      "id": 47,
+      "building": 1,
+      "floor": 11,
+      "column": 2,
+      "rooms": 1,
+      "area": 41
+    },
+    {
+      "id": 48,
+      "building": 1,
+      "floor": 11,
+      "column": 3,
+      "rooms": 2,
+      "area": 61
+    },
+    {
+      "id": 49,
+      "building": 1,
+      "floor": 11,
+      "column": 4,
+      "rooms": 3,
+      "area": 99
+    },
+    {
+      "id": 50,
+      "building": 1,
+      "floor": 12,
+      "column": 0,
+      "rooms": 3,
+      "area": 99
+    },
+    {
+      "id": 51,
+      "building": 1,
+      "floor": 12,
+      "column": 1,
+      "rooms": 2,
+      "area": 61
+    },
+    {
+      "id": 52,
+      "building": 1,
+      "floor": 12,
+      "column": 2,
+      "rooms": 1,
+      "area": 41
+    },
+    {
+      "id": 53,
+      "building": 1,
+      "floor": 12,
+      "column": 3,
+      "rooms": 2,
+      "area": 61
+    },
+    {
+      "id": 54,
+      "building": 1,
+      "floor": 12,
+      "column": 4,
+      "rooms": 3,
+      "area": 99
+    },
+    {
+      "id": 55,
+      "building": 2,
+      "floor": 2,
+      "column": 0,
+      "rooms": 3,
+      "area": 99
+    },
+    {
+      "id": 56,
+      "building": 2,
+      "floor": 2,
+      "column": 1,
+      "rooms": 2,
+      "area": 61
+    },
+    {
+      "id": 57,
+      "building": 2,
+      "floor": 2,
+      "column": 2,
+      "rooms": 1,
+      "area": 41
+    },
+    {
+      "id": 58,
+      "building": 2,
+      "floor": 2,
+      "column": 3,
+      "rooms": 2,
+      "area": 61
+    },
+    {
+      "id": 59,
+      "building": 2,
+      "floor": 2,
+      "column": 4,
+      "rooms": 3,
+      "area": 99
+    },
+    {
+      "id": 60,
+      "building": 2,
+      "floor": 3,
+      "column": 0,
+      "rooms": 3,
+      "area": 99
+    },
+    {
+      "id": 61,
+      "building": 2,
+      "floor": 3,
+      "column": 1,
+      "rooms": 2,
+      "area": 61
+    },
+    {
+      "id": 62,
+      "building": 2,
+      "floor": 3,
+      "column": 2,
+      "rooms": 1,
+      "area": 41
+    },
+    {
+      "id": 63,
+      "building": 2,
+      "floor": 3,
+      "column": 3,
+      "rooms": 2,
+      "area": 61
+    },
+    {
+      "id": 64,
+      "building": 2,
+      "floor": 3,
+      "column": 4,
+      "rooms": 3,
+      "area": 99
+    },
+    {
+      "id": 65,
+      "building": 2,
+      "floor": 4,
+      "column": 0,
+      "rooms": 3,
+      "area": 99
+    },
+    {
+      "id": 66,
+      "building": 2,
+      "floor": 4,
+      "column": 1,
+      "rooms": 2,
+      "area": 61
+    },
+    {
+      "id": 67,
+      "building": 2,
+      "floor": 4,
+      "column": 2,
+      "rooms": 1,
+      "area": 41
+    },
+    {
+      "id": 68,
+      "building": 2,
+      "floor": 4,
+      "column": 3,
+      "rooms": 2,
+      "area": 61
+    },
+    {
+      "id": 69,
+      "building": 2,
+      "floor": 4,
+      "column": 4,
+      "rooms": 3,
+      "area": 99
+    },
+    {
+      "id": 70,
+      "building": 2,
+      "floor": 5,
+      "column": 0,
+      "rooms": 3,
+      "area": 99
+    },
+    {
+      "id": 71,
+      "building": 2,
+      "floor": 5,
+      "column": 1,
+      "rooms": 2,
+      "area": 61
+    },
+    {
+      "id": 72,
+      "building": 2,
+      "floor": 5,
+      "column": 2,
+      "rooms": 1,
+      "area": 41
+    },
+    {
+      "id": 73,
+      "building": 2,
+      "floor": 5,
+      "column": 3,
+      "rooms": 2,
+      "area": 61
+    },
+    {
+      "id": 74,
+      "building": 2,
+      "floor": 5,
+      "column": 4,
+      "rooms": 3,
+      "area": 99
+    },
+    {
+      "id": 75,
+      "building": 2,
+      "floor": 6,
+      "column": 0,
+      "rooms": 3,
+      "area": 99
+    },
+    {
+      "id": 76,
+      "building": 2,
+      "floor": 6,
+      "column": 1,
+      "rooms": 2,
+      "area": 61
+    },
+    {
+      "id": 77,
+      "building": 2,
+      "floor": 6,
+      "column": 2,
+      "rooms": 1,
+      "area": 41
+    },
+    {
+      "id": 78,
+      "building": 2,
+      "floor": 6,
+      "column": 3,
+      "rooms": 2,
+      "area": 61
+    },
+    {
+      "id": 79,
+      "building": 2,
+      "floor": 6,
+      "column": 4,
+      "rooms": 3,
+      "area": 99
+    },
+    {
+      "id": 80,
+      "building": 2,
+      "floor": 7,
+      "column": 0,
+      "rooms": 3,
+      "area": 99
+    },
+    {
+      "id": 81,
+      "building": 2,
+      "floor": 7,
+      "column": 1,
+      "rooms": 2,
+      "area": 61
+    },
+    {
+      "id": 82,
+      "building": 2,
+      "floor": 7,
+      "column": 2,
+      "rooms": 1,
+      "area": 41
+    },
+    {
+      "id": 83,
+      "building": 2,
+      "floor": 7,
+      "column": 3,
+      "rooms": 2,
+      "area": 61
+    },
+    {
+      "id": 84,
+      "building": 2,
+      "floor": 7,
+      "column": 4,
+      "rooms": 3,
+      "area": 99
+    },
+    {
+      "id": 85,
+      "building": 2,
+      "floor": 8,
+      "column": 0,
+      "rooms": 3,
+      "area": 99
+    },
+    {
+      "id": 86,
+      "building": 2,
+      "floor": 8,
+      "column": 1,
+      "rooms": 2,
+      "area": 61
+    },
+    {
+      "id": 87,
+      "building": 2,
+      "floor": 8,
+      "column": 2,
+      "rooms": 1,
+      "area": 41
+    },
+    {
+      "id": 88,
+      "building": 2,
+      "floor": 8,
+      "column": 3,
+      "rooms": 2,
+      "area": 61
+    },
+    {
+      "id": 89,
+      "building": 2,
+      "floor": 8,
+      "column": 4,
+      "rooms": 3,
+      "area": 99
+    },
+    {
+      "id": 90,
+      "building": 2,
+      "floor": 9,
+      "column": 0,
+      "rooms": 3,
+      "area": 99
+    },
+    {
+      "id": 91,
+      "building": 2,
+      "floor": 9,
+      "column": 1,
+      "rooms": 2,
+      "area": 61
+    },
+    {
+      "id": 92,
+      "building": 2,
+      "floor": 9,
+      "column": 2,
+      "rooms": 1,
+      "area": 41
+    },
+    {
+      "id": 93,
+      "building": 2,
+      "floor": 9,
+      "column": 3,
+      "rooms": 2,
+      "area": 61
+    },
+    {
+      "id": 94,
+      "building": 2,
+      "floor": 9,
+      "column": 4,
+      "rooms": 3,
+      "area": 99
+    },
+    {
+      "id": 95,
+      "building": 2,
+      "floor": 10,
+      "column": 0,
+      "rooms": 3,
+      "area": 99
+    },
+    {
+      "id": 96,
+      "building": 2,
+      "floor": 10,
+      "column": 1,
+      "rooms": 2,
+      "area": 61
+    },
+    {
+      "id": 97,
+      "building": 2,
+      "floor": 10,
+      "column": 2,
+      "rooms": 1,
+      "area": 41
+    },
+    {
+      "id": 98,
+      "building": 2,
+      "floor": 10,
+      "column": 3,
+      "rooms": 2,
+      "area": 61
+    },
+    {
+      "id": 99,
+      "building": 2,
+      "floor": 10,
+      "column": 4,
+      "rooms": 3,
+      "area": 99
+    },
+    {
+      "id": 100,
+      "building": 2,
+      "floor": 11,
+      "column": 0,
+      "rooms": 3,
+      "area": 99
+    },
+    {
+      "id": 101,
+      "building": 2,
+      "floor": 11,
+      "column": 1,
+      "rooms": 2,
+      "area": 61
+    },
+    {
+      "id": 102,
+      "building": 2,
+      "floor": 11,
+      "column": 2,
+      "rooms": 1,
+      "area": 41
+    },
+    {
+      "id": 103,
+      "building": 2,
+      "floor": 11,
+      "column": 3,
+      "rooms": 2,
+      "area": 61
+    },
+    {
+      "id": 104,
+      "building": 2,
+      "floor": 11,
+      "column": 4,
+      "rooms": 3,
+      "area": 99
+    },
+    {
+      "id": 105,
+      "building": 2,
+      "floor": 12,
+      "column": 0,
+      "rooms": 3,
+      "area": 99
+    },
+    {
+      "id": 106,
+      "building": 2,
+      "floor": 12,
+      "column": 1,
+      "rooms": 2,
+      "area": 61
+    },
+    {
+      "id": 107,
+      "building": 2,
+      "floor": 12,
+      "column": 2,
+      "rooms": 1,
+      "area": 41
+    },
+    {
+      "id": 108,
+      "building": 2,
+      "floor": 12,
+      "column": 3,
+      "rooms": 2,
+      "area": 61
+    },
+    {
+      "id": 109,
+      "building": 2,
+      "floor": 12,
+      "column": 4,
+      "rooms": 3,
+      "area": 99
+    },
+    {
+      "id": 110,
+      "building": 3,
+      "floor": 2,
+      "column": 0,
+      "rooms": 3,
+      "area": 99
+    },
+    {
+      "id": 111,
+      "building": 3,
+      "floor": 2,
+      "column": 1,
+      "rooms": 2,
+      "area": 61
+    },
+    {
+      "id": 112,
+      "building": 3,
+      "floor": 2,
+      "column": 2,
+      "rooms": 1,
+      "area": 41
+    },
+    {
+      "id": 113,
+      "building": 3,
+      "floor": 2,
+      "column": 3,
+      "rooms": 2,
+      "area": 61
+    },
+    {
+      "id": 114,
+      "building": 3,
+      "floor": 2,
+      "column": 4,
+      "rooms": 3,
+      "area": 99
+    },
+    {
+      "id": 115,
+      "building": 3,
+      "floor": 3,
+      "column": 0,
+      "rooms": 3,
+      "area": 99
+    },
+    {
+      "id": 116,
+      "building": 3,
+      "floor": 3,
+      "column": 1,
+      "rooms": 2,
+      "area": 61
+    },
+    {
+      "id": 117,
+      "building": 3,
+      "floor": 3,
+      "column": 2,
+      "rooms": 1,
+      "area": 41
+    },
+    {
+      "id": 118,
+      "building": 3,
+      "floor": 3,
+      "column": 3,
+      "rooms": 2,
+      "area": 61
+    },
+    {
+      "id": 119,
+      "building": 3,
+      "floor": 3,
+      "column": 4,
+      "rooms": 3,
+      "area": 99
+    },
+    {
+      "id": 120,
+      "building": 3,
+      "floor": 4,
+      "column": 0,
+      "rooms": 3,
+      "area": 99
+    },
+    {
+      "id": 121,
+      "building": 3,
+      "floor": 4,
+      "column": 1,
+      "rooms": 2,
+      "area": 61
+    },
+    {
+      "id": 122,
+      "building": 3,
+      "floor": 4,
+      "column": 2,
+      "rooms": 1,
+      "area": 41
+    },
+    {
+      "id": 123,
+      "building": 3,
+      "floor": 4,
+      "column": 3,
+      "rooms": 2,
+      "area": 61
+    },
+    {
+      "id": 124,
+      "building": 3,
+      "floor": 4,
+      "column": 4,
+      "rooms": 3,
+      "area": 99
+    },
+    {
+      "id": 125,
+      "building": 3,
+      "floor": 5,
+      "column": 0,
+      "rooms": 3,
+      "area": 99
+    },
+    {
+      "id": 126,
+      "building": 3,
+      "floor": 5,
+      "column": 1,
+      "rooms": 2,
+      "area": 61
+    },
+    {
+      "id": 127,
+      "building": 3,
+      "floor": 5,
+      "column": 2,
+      "rooms": 1,
+      "area": 41
+    },
+    {
+      "id": 128,
+      "building": 3,
+      "floor": 5,
+      "column": 3,
+      "rooms": 2,
+      "area": 61
+    },
+    {
+      "id": 129,
+      "building": 3,
+      "floor": 5,
+      "column": 4,
+      "rooms": 3,
+      "area": 99
+    },
+    {
+      "id": 130,
+      "building": 3,
+      "floor": 6,
+      "column": 0,
+      "rooms": 3,
+      "area": 99
+    },
+    {
+      "id": 131,
+      "building": 3,
+      "floor": 6,
+      "column": 1,
+      "rooms": 2,
+      "area": 61
+    },
+    {
+      "id": 132,
+      "building": 3,
+      "floor": 6,
+      "column": 2,
+      "rooms": 1,
+      "area": 41
+    },
+    {
+      "id": 133,
+      "building": 3,
+      "floor": 6,
+      "column": 3,
+      "rooms": 2,
+      "area": 61
+    },
+    {
+      "id": 134,
+      "building": 3,
+      "floor": 6,
+      "column": 4,
+      "rooms": 3,
+      "area": 99
+    },
+    {
+      "id": 135,
+      "building": 3,
+      "floor": 7,
+      "column": 0,
+      "rooms": 3,
+      "area": 99
+    },
+    {
+      "id": 136,
+      "building": 3,
+      "floor": 7,
+      "column": 1,
+      "rooms": 2,
+      "area": 61
+    },
+    {
+      "id": 137,
+      "building": 3,
+      "floor": 7,
+      "column": 2,
+      "rooms": 1,
+      "area": 41
+    },
+    {
+      "id": 138,
+      "building": 3,
+      "floor": 7,
+      "column": 3,
+      "rooms": 2,
+      "area": 61
+    },
+    {
+      "id": 139,
+      "building": 3,
+      "floor": 7,
+      "column": 4,
+      "rooms": 3,
+      "area": 99
+    },
+    {
+      "id": 140,
+      "building": 3,
+      "floor": 8,
+      "column": 0,
+      "rooms": 3,
+      "area": 99
+    },
+    {
+      "id": 141,
+      "building": 3,
+      "floor": 8,
+      "column": 1,
+      "rooms": 2,
+      "area": 61
+    },
+    {
+      "id": 142,
+      "building": 3,
+      "floor": 8,
+      "column": 2,
+      "rooms": 1,
+      "area": 41
+    },
+    {
+      "id": 143,
+      "building": 3,
+      "floor": 8,
+      "column": 3,
+      "rooms": 2,
+      "area": 61
+    },
+    {
+      "id": 144,
+      "building": 3,
+      "floor": 8,
+      "column": 4,
+      "rooms": 3,
+      "area": 99
+    },
+    {
+      "id": 145,
+      "building": 3,
+      "floor": 9,
+      "column": 0,
+      "rooms": 3,
+      "area": 99
+    },
+    {
+      "id": 146,
+      "building": 3,
+      "floor": 9,
+      "column": 1,
+      "rooms": 2,
+      "area": 61
+    },
+    {
+      "id": 147,
+      "building": 3,
+      "floor": 9,
+      "column": 2,
+      "rooms": 1,
+      "area": 41
+    },
+    {
+      "id": 148,
+      "building": 3,
+      "floor": 9,
+      "column": 3,
+      "rooms": 2,
+      "area": 61
+    },
+    {
+      "id": 149,
+      "building": 3,
+      "floor": 9,
+      "column": 4,
+      "rooms": 3,
+      "area": 99
+    },
+    {
+      "id": 150,
+      "building": 3,
+      "floor": 10,
+      "column": 0,
+      "rooms": 3,
+      "area": 99
+    },
+    {
+      "id": 151,
+      "building": 3,
+      "floor": 10,
+      "column": 1,
+      "rooms": 2,
+      "area": 61
+    },
+    {
+      "id": 152,
+      "building": 3,
+      "floor": 10,
+      "column": 2,
+      "rooms": 1,
+      "area": 41
+    },
+    {
+      "id": 153,
+      "building": 3,
+      "floor": 10,
+      "column": 3,
+      "rooms": 2,
+      "area": 61
+    },
+    {
+      "id": 154,
+      "building": 3,
+      "floor": 10,
+      "column": 4,
+      "rooms": 3,
+      "area": 99
+    },
+    {
+      "id": 155,
+      "building": 3,
+      "floor": 11,
+      "column": 0,
+      "rooms": 3,
+      "area": 99
+    },
+    {
+      "id": 156,
+      "building": 3,
+      "floor": 11,
+      "column": 1,
+      "rooms": 2,
+      "area": 61
+    },
+    {
+      "id": 157,
+      "building": 3,
+      "floor": 11,
+      "column": 2,
+      "rooms": 1,
+      "area": 41
+    },
+    {
+      "id": 158,
+      "building": 3,
+      "floor": 11,
+      "column": 3,
+      "rooms": 2,
+      "area": 61
+    },
+    {
+      "id": 159,
+      "building": 3,
+      "floor": 11,
+      "column": 4,
+      "rooms": 3,
+      "area": 99
+    },
+    {
+      "id": 160,
+      "building": 3,
+      "floor": 12,
+      "column": 0,
+      "rooms": 3,
+      "area": 99
+    },
+    {
+      "id": 161,
+      "building": 3,
+      "floor": 12,
+      "column": 1,
+      "rooms": 2,
+      "area": 61
+    },
+    {
+      "id": 162,
+      "building": 3,
+      "floor": 12,
+      "column": 2,
+      "rooms": 1,
+      "area": 41
+    },
+    {
+      "id": 163,
+      "building": 3,
+      "floor": 12,
+      "column": 3,
+      "rooms": 2,
+      "area": 61
+    },
+    {
+      "id": 164,
+      "building": 3,
+      "floor": 12,
+      "column": 4,
+      "rooms": 3,
+      "area": 99
+    },
+    {
+      "id": 165,
+      "building": 4,
+      "floor": 2,
+      "column": 0,
+      "rooms": 3,
+      "area": 110
+    },
+    {
+      "id": 166,
+      "building": 4,
+      "floor": 2,
+      "column": 1,
+      "rooms": 2,
+      "area": 72
+    },
+    {
+      "id": 167,
+      "building": 4,
+      "floor": 2,
+      "column": 2,
+      "rooms": 1,
+      "area": 47
+    },
+    {
+      "id": 168,
+      "building": 4,
+      "floor": 2,
+      "column": 3,
+      "rooms": 2,
+      "area": 72
+    },
+    {
+      "id": 169,
+      "building": 4,
+      "floor": 2,
+      "column": 4,
+      "rooms": 3,
+      "area": 110
+    },
+    {
+      "id": 170,
+      "building": 4,
+      "floor": 3,
+      "column": 0,
+      "rooms": 3,
+      "area": 110
+    },
+    {
+      "id": 171,
+      "building": 4,
+      "floor": 3,
+      "column": 1,
+      "rooms": 2,
+      "area": 72
+    },
+    {
+      "id": 172,
+      "building": 4,
+      "floor": 3,
+      "column": 2,
+      "rooms": 1,
+      "area": 47
+    },
+    {
+      "id": 173,
+      "building": 4,
+      "floor": 3,
+      "column": 3,
+      "rooms": 2,
+      "area": 72
+    },
+    {
+      "id": 174,
+      "building": 4,
+      "floor": 3,
+      "column": 4,
+      "rooms": 3,
+      "area": 110
+    },
+    {
+      "id": 175,
+      "building": 4,
+      "floor": 4,
+      "column": 0,
+      "rooms": 3,
+      "area": 110
+    },
+    {
+      "id": 176,
+      "building": 4,
+      "floor": 4,
+      "column": 1,
+      "rooms": 2,
+      "area": 72
+    },
+    {
+      "id": 177,
+      "building": 4,
+      "floor": 4,
+      "column": 2,
+      "rooms": 1,
+      "area": 47
+    },
+    {
+      "id": 178,
+      "building": 4,
+      "floor": 4,
+      "column": 3,
+      "rooms": 2,
+      "area": 72
+    },
+    {
+      "id": 179,
+      "building": 4,
+      "floor": 4,
+      "column": 4,
+      "rooms": 3,
+      "area": 110
+    },
+    {
+      "id": 180,
+      "building": 4,
+      "floor": 5,
+      "column": 0,
+      "rooms": 3,
+      "area": 110
+    },
+    {
+      "id": 181,
+      "building": 4,
+      "floor": 5,
+      "column": 1,
+      "rooms": 2,
+      "area": 72
+    },
+    {
+      "id": 182,
+      "building": 4,
+      "floor": 5,
+      "column": 2,
+      "rooms": 1,
+      "area": 47
+    },
+    {
+      "id": 183,
+      "building": 4,
+      "floor": 5,
+      "column": 3,
+      "rooms": 2,
+      "area": 72
+    },
+    {
+      "id": 184,
+      "building": 4,
+      "floor": 5,
+      "column": 4,
+      "rooms": 3,
+      "area": 110
+    },
+    {
+      "id": 185,
+      "building": 4,
+      "floor": 6,
+      "column": 0,
+      "rooms": 3,
+      "area": 110
+    },
+    {
+      "id": 186,
+      "building": 4,
+      "floor": 6,
+      "column": 1,
+      "rooms": 2,
+      "area": 72
+    },
+    {
+      "id": 187,
+      "building": 4,
+      "floor": 6,
+      "column": 2,
+      "rooms": 1,
+      "area": 47
+    },
+    {
+      "id": 188,
+      "building": 4,
+      "floor": 6,
+      "column": 3,
+      "rooms": 2,
+      "area": 72
+    },
+    {
+      "id": 189,
+      "building": 4,
+      "floor": 6,
+      "column": 4,
+      "rooms": 3,
+      "area": 110
+    },
+    {
+      "id": 190,
+      "building": 4,
+      "floor": 7,
+      "column": 0,
+      "rooms": 3,
+      "area": 110
+    },
+    {
+      "id": 191,
+      "building": 4,
+      "floor": 7,
+      "column": 1,
+      "rooms": 2,
+      "area": 72
+    },
+    {
+      "id": 192,
+      "building": 4,
+      "floor": 7,
+      "column": 2,
+      "rooms": 1,
+      "area": 47
+    },
+    {
+      "id": 193,
+      "building": 4,
+      "floor": 7,
+      "column": 3,
+      "rooms": 2,
+      "area": 72
+    },
+    {
+      "id": 194,
+      "building": 4,
+      "floor": 7,
+      "column": 4,
+      "rooms": 3,
+      "area": 110
+    },
+    {
+      "id": 195,
+      "building": 4,
+      "floor": 8,
+      "column": 0,
+      "rooms": 3,
+      "area": 110
+    },
+    {
+      "id": 196,
+      "building": 4,
+      "floor": 8,
+      "column": 1,
+      "rooms": 2,
+      "area": 72
+    },
+    {
+      "id": 197,
+      "building": 4,
+      "floor": 8,
+      "column": 2,
+      "rooms": 1,
+      "area": 47
+    },
+    {
+      "id": 198,
+      "building": 4,
+      "floor": 8,
+      "column": 3,
+      "rooms": 2,
+      "area": 72
+    },
+    {
+      "id": 199,
+      "building": 4,
+      "floor": 8,
+      "column": 4,
+      "rooms": 3,
+      "area": 110
+    },
+    {
+      "id": 200,
+      "building": 4,
+      "floor": 9,
+      "column": 0,
+      "rooms": 3,
+      "area": 110
+    },
+    {
+      "id": 201,
+      "building": 4,
+      "floor": 9,
+      "column": 1,
+      "rooms": 2,
+      "area": 72
+    },
+    {
+      "id": 202,
+      "building": 4,
+      "floor": 9,
+      "column": 2,
+      "rooms": 1,
+      "area": 47
+    },
+    {
+      "id": 203,
+      "building": 4,
+      "floor": 9,
+      "column": 3,
+      "rooms": 2,
+      "area": 72
+    },
+    {
+      "id": 204,
+      "building": 4,
+      "floor": 9,
+      "column": 4,
+      "rooms": 3,
+      "area": 110
+    },
+    {
+      "id": 205,
+      "building": 4,
+      "floor": 10,
+      "column": 0,
+      "rooms": 3,
+      "area": 110
+    },
+    {
+      "id": 206,
+      "building": 4,
+      "floor": 10,
+      "column": 1,
+      "rooms": 2,
+      "area": 72
+    },
+    {
+      "id": 207,
+      "building": 4,
+      "floor": 10,
+      "column": 2,
+      "rooms": 1,
+      "area": 47
+    },
+    {
+      "id": 208,
+      "building": 4,
+      "floor": 10,
+      "column": 3,
+      "rooms": 2,
+      "area": 72
+    },
+    {
+      "id": 209,
+      "building": 4,
+      "floor": 10,
+      "column": 4,
+      "rooms": 3,
+      "area": 110
+    },
+    {
+      "id": 210,
+      "building": 4,
+      "floor": 11,
+      "column": 0,
+      "rooms": 3,
+      "area": 110
+    },
+    {
+      "id": 211,
+      "building": 4,
+      "floor": 11,
+      "column": 1,
+      "rooms": 2,
+      "area": 72
+    },
+    {
+      "id": 212,
+      "building": 4,
+      "floor": 11,
+      "column": 2,
+      "rooms": 1,
+      "area": 47
+    },
+    {
+      "id": 213,
+      "building": 4,
+      "floor": 11,
+      "column": 3,
+      "rooms": 2,
+      "area": 72
+    },
+    {
+      "id": 214,
+      "building": 4,
+      "floor": 11,
+      "column": 4,
+      "rooms": 3,
+      "area": 110
+    },
+    {
+      "id": 215,
+      "building": 4,
+      "floor": 12,
+      "column": 0,
+      "rooms": 3,
+      "area": 110
+    },
+    {
+      "id": 216,
+      "building": 4,
+      "floor": 12,
+      "column": 1,
+      "rooms": 2,
+      "area": 72
+    },
+    {
+      "id": 217,
+      "building": 4,
+      "floor": 12,
+      "column": 2,
+      "rooms": 1,
+      "area": 47
+    },
+    {
+      "id": 218,
+      "building": 4,
+      "floor": 12,
+      "column": 3,
+      "rooms": 2,
+      "area": 72
+    },
+    {
+      "id": 219,
+      "building": 4,
+      "floor": 12,
+      "column": 4,
+      "rooms": 3,
+      "area": 110
+    },
+    {
+      "id": 220,
+      "building": 5,
+      "floor": 2,
+      "column": 0,
+      "rooms": 3,
+      "area": 110
+    },
+    {
+      "id": 221,
+      "building": 5,
+      "floor": 2,
+      "column": 1,
+      "rooms": 2,
+      "area": 72
+    },
+    {
+      "id": 222,
+      "building": 5,
+      "floor": 2,
+      "column": 2,
+      "rooms": 1,
+      "area": 47
+    },
+    {
+      "id": 223,
+      "building": 5,
+      "floor": 2,
+      "column": 3,
+      "rooms": 2,
+      "area": 72
+    },
+    {
+      "id": 224,
+      "building": 5,
+      "floor": 2,
+      "column": 4,
+      "rooms": 3,
+      "area": 110
+    },
+    {
+      "id": 225,
+      "building": 5,
+      "floor": 3,
+      "column": 0,
+      "rooms": 3,
+      "area": 110
+    },
+    {
+      "id": 226,
+      "building": 5,
+      "floor": 3,
+      "column": 1,
+      "rooms": 2,
+      "area": 72
+    },
+    {
+      "id": 227,
+      "building": 5,
+      "floor": 3,
+      "column": 2,
+      "rooms": 1,
+      "area": 47
+    },
+    {
+      "id": 228,
+      "building": 5,
+      "floor": 3,
+      "column": 3,
+      "rooms": 2,
+      "area": 72
+    },
+    {
+      "id": 229,
+      "building": 5,
+      "floor": 3,
+      "column": 4,
+      "rooms": 3,
+      "area": 110
+    },
+    {
+      "id": 230,
+      "building": 5,
+      "floor": 4,
+      "column": 0,
+      "rooms": 3,
+      "area": 110
+    },
+    {
+      "id": 231,
+      "building": 5,
+      "floor": 4,
+      "column": 1,
+      "rooms": 2,
+      "area": 72
+    },
+    {
+      "id": 232,
+      "building": 5,
+      "floor": 4,
+      "column": 2,
+      "rooms": 1,
+      "area": 47
+    },
+    {
+      "id": 233,
+      "building": 5,
+      "floor": 4,
+      "column": 3,
+      "rooms": 2,
+      "area": 72
+    },
+    {
+      "id": 234,
+      "building": 5,
+      "floor": 4,
+      "column": 4,
+      "rooms": 3,
+      "area": 110
+    },
+    {
+      "id": 235,
+      "building": 5,
+      "floor": 5,
+      "column": 0,
+      "rooms": 3,
+      "area": 110
+    },
+    {
+      "id": 236,
+      "building": 5,
+      "floor": 5,
+      "column": 1,
+      "rooms": 2,
+      "area": 72
+    },
+    {
+      "id": 237,
+      "building": 5,
+      "floor": 5,
+      "column": 2,
+      "rooms": 1,
+      "area": 47
+    },
+    {
+      "id": 238,
+      "building": 5,
+      "floor": 5,
+      "column": 3,
+      "rooms": 2,
+      "area": 72
+    },
+    {
+      "id": 239,
+      "building": 5,
+      "floor": 5,
+      "column": 4,
+      "rooms": 3,
+      "area": 110
+    },
+    {
+      "id": 240,
+      "building": 5,
+      "floor": 6,
+      "column": 0,
+      "rooms": 3,
+      "area": 110
+    },
+    {
+      "id": 241,
+      "building": 5,
+      "floor": 6,
+      "column": 1,
+      "rooms": 2,
+      "area": 72
+    },
+    {
+      "id": 242,
+      "building": 5,
+      "floor": 6,
+      "column": 2,
+      "rooms": 1,
+      "area": 47
+    },
+    {
+      "id": 243,
+      "building": 5,
+      "floor": 6,
+      "column": 3,
+      "rooms": 2,
+      "area": 72
+    },
+    {
+      "id": 244,
+      "building": 5,
+      "floor": 6,
+      "column": 4,
+      "rooms": 3,
+      "area": 110
+    },
+    {
+      "id": 245,
+      "building": 5,
+      "floor": 7,
+      "column": 0,
+      "rooms": 3,
+      "area": 110
+    },
+    {
+      "id": 246,
+      "building": 5,
+      "floor": 7,
+      "column": 1,
+      "rooms": 2,
+      "area": 72
+    },
+    {
+      "id": 247,
+      "building": 5,
+      "floor": 7,
+      "column": 2,
+      "rooms": 1,
+      "area": 47
+    },
+    {
+      "id": 248,
+      "building": 5,
+      "floor": 7,
+      "column": 3,
+      "rooms": 2,
+      "area": 72
+    },
+    {
+      "id": 249,
+      "building": 5,
+      "floor": 7,
+      "column": 4,
+      "rooms": 3,
+      "area": 110
+    },
+    {
+      "id": 250,
+      "building": 5,
+      "floor": 8,
+      "column": 0,
+      "rooms": 3,
+      "area": 110
+    },
+    {
+      "id": 251,
+      "building": 5,
+      "floor": 8,
+      "column": 1,
+      "rooms": 2,
+      "area": 72
+    },
+    {
+      "id": 252,
+      "building": 5,
+      "floor": 8,
+      "column": 2,
+      "rooms": 1,
+      "area": 47
+    },
+    {
+      "id": 253,
+      "building": 5,
+      "floor": 8,
+      "column": 3,
+      "rooms": 2,
+      "area": 72
+    },
+    {
+      "id": 254,
+      "building": 5,
+      "floor": 8,
+      "column": 4,
+      "rooms": 3,
+      "area": 110
+    },
+    {
+      "id": 255,
+      "building": 5,
+      "floor": 9,
+      "column": 0,
+      "rooms": 3,
+      "area": 110
+    },
+    {
+      "id": 256,
+      "building": 5,
+      "floor": 9,
+      "column": 1,
+      "rooms": 2,
+      "area": 72
+    },
+    {
+      "id": 257,
+      "building": 5,
+      "floor": 9,
+      "column": 2,
+      "rooms": 1,
+      "area": 47
+    },
+    {
+      "id": 258,
+      "building": 5,
+      "floor": 9,
+      "column": 3,
+      "rooms": 2,
+      "area": 72
+    },
+    {
+      "id": 259,
+      "building": 5,
+      "floor": 9,
+      "column": 4,
+      "rooms": 3,
+      "area": 110
+    },
+    {
+      "id": 260,
+      "building": 5,
+      "floor": 10,
+      "column": 0,
+      "rooms": 3,
+      "area": 110
+    },
+    {
+      "id": 261,
+      "building": 5,
+      "floor": 10,
+      "column": 1,
+      "rooms": 2,
+      "area": 72
+    },
+    {
+      "id": 262,
+      "building": 5,
+      "floor": 10,
+      "column": 2,
+      "rooms": 1,
+      "area": 47
+    },
+    {
+      "id": 263,
+      "building": 5,
+      "floor": 10,
+      "column": 3,
+      "rooms": 2,
+      "area": 72
+    },
+    {
+      "id": 264,
+      "building": 5,
+      "floor": 10,
+      "column": 4,
+      "rooms": 3,
+      "area": 110
+    },
+    {
+      "id": 265,
+      "building": 5,
+      "floor": 11,
+      "column": 0,
+      "rooms": 3,
+      "area": 110
+    },
+    {
+      "id": 266,
+      "building": 5,
+      "floor": 11,
+      "column": 1,
+      "rooms": 2,
+      "area": 72
+    },
+    {
+      "id": 267,
+      "building": 5,
+      "floor": 11,
+      "column": 2,
+      "rooms": 1,
+      "area": 47
+    },
+    {
+      "id": 268,
+      "building": 5,
+      "floor": 11,
+      "column": 3,
+      "rooms": 2,
+      "area": 72
+    },
+    {
+      "id": 269,
+      "building": 5,
+      "floor": 11,
+      "column": 4,
+      "rooms": 3,
+      "area": 110
+    },
+    {
+      "id": 270,
+      "building": 5,
+      "floor": 12,
+      "column": 0,
+      "rooms": 3,
+      "area": 110
+    },
+    {
+      "id": 271,
+      "building": 5,
+      "floor": 12,
+      "column": 1,
+      "rooms": 2,
+      "area": 72
+    },
+    {
+      "id": 272,
+      "building": 5,
+      "floor": 12,
+      "column": 2,
+      "rooms": 1,
+      "area": 47
+    },
+    {
+      "id": 273,
+      "building": 5,
+      "floor": 12,
+      "column": 3,
+      "rooms": 2,
+      "area": 72
+    },
+    {
+      "id": 274,
+      "building": 5,
+      "floor": 12,
+      "column": 4,
+      "rooms": 3,
+      "area": 110
+    },
+    {
+      "id": 275,
+      "building": 6,
+      "floor": 2,
+      "column": 0,
+      "rooms": 3,
+      "area": 110
+    },
+    {
+      "id": 276,
+      "building": 6,
+      "floor": 2,
+      "column": 1,
+      "rooms": 2,
+      "area": 72
+    },
+    {
+      "id": 277,
+      "building": 6,
+      "floor": 2,
+      "column": 2,
+      "rooms": 1,
+      "area": 47
+    },
+    {
+      "id": 278,
+      "building": 6,
+      "floor": 2,
+      "column": 3,
+      "rooms": 2,
+      "area": 72
+    },
+    {
+      "id": 279,
+      "building": 6,
+      "floor": 2,
+      "column": 4,
+      "rooms": 3,
+      "area": 110
+    },
+    {
+      "id": 280,
+      "building": 6,
+      "floor": 3,
+      "column": 0,
+      "rooms": 3,
+      "area": 110
+    },
+    {
+      "id": 281,
+      "building": 6,
+      "floor": 3,
+      "column": 1,
+      "rooms": 2,
+      "area": 72
+    },
+    {
+      "id": 282,
+      "building": 6,
+      "floor": 3,
+      "column": 2,
+      "rooms": 1,
+      "area": 47
+    },
+    {
+      "id": 283,
+      "building": 6,
+      "floor": 3,
+      "column": 3,
+      "rooms": 2,
+      "area": 72
+    },
+    {
+      "id": 284,
+      "building": 6,
+      "floor": 3,
+      "column": 4,
+      "rooms": 3,
+      "area": 110
+    },
+    {
+      "id": 285,
+      "building": 6,
+      "floor": 4,
+      "column": 0,
+      "rooms": 3,
+      "area": 110
+    },
+    {
+      "id": 286,
+      "building": 6,
+      "floor": 4,
+      "column": 1,
+      "rooms": 2,
+      "area": 72
+    },
+    {
+      "id": 287,
+      "building": 6,
+      "floor": 4,
+      "column": 2,
+      "rooms": 1,
+      "area": 47
+    },
+    {
+      "id": 288,
+      "building": 6,
+      "floor": 4,
+      "column": 3,
+      "rooms": 2,
+      "area": 72
+    },
+    {
+      "id": 289,
+      "building": 6,
+      "floor": 4,
+      "column": 4,
+      "rooms": 3,
+      "area": 110
+    },
+    {
+      "id": 290,
+      "building": 6,
+      "floor": 5,
+      "column": 0,
+      "rooms": 3,
+      "area": 110
+    },
+    {
+      "id": 291,
+      "building": 6,
+      "floor": 5,
+      "column": 1,
+      "rooms": 2,
+      "area": 72
+    },
+    {
+      "id": 292,
+      "building": 6,
+      "floor": 5,
+      "column": 2,
+      "rooms": 1,
+      "area": 47
+    },
+    {
+      "id": 293,
+      "building": 6,
+      "floor": 5,
+      "column": 3,
+      "rooms": 2,
+      "area": 72
+    },
+    {
+      "id": 294,
+      "building": 6,
+      "floor": 5,
+      "column": 4,
+      "rooms": 3,
+      "area": 110
+    },
+    {
+      "id": 295,
+      "building": 6,
+      "floor": 6,
+      "column": 0,
+      "rooms": 3,
+      "area": 110
+    },
+    {
+      "id": 296,
+      "building": 6,
+      "floor": 6,
+      "column": 1,
+      "rooms": 2,
+      "area": 72
+    },
+    {
+      "id": 297,
+      "building": 6,
+      "floor": 6,
+      "column": 2,
+      "rooms": 1,
+      "area": 47
+    },
+    {
+      "id": 298,
+      "building": 6,
+      "floor": 6,
+      "column": 3,
+      "rooms": 2,
+      "area": 72
+    },
+    {
+      "id": 299,
+      "building": 6,
+      "floor": 6,
+      "column": 4,
+      "rooms": 3,
+      "area": 110
+    },
+    {
+      "id": 300,
+      "building": 6,
+      "floor": 7,
+      "column": 0,
+      "rooms": 3,
+      "area": 110
+    },
+    {
+      "id": 301,
+      "building": 6,
+      "floor": 7,
+      "column": 1,
+      "rooms": 2,
+      "area": 72
+    },
+    {
+      "id": 302,
+      "building": 6,
+      "floor": 7,
+      "column": 2,
+      "rooms": 1,
+      "area": 47
+    },
+    {
+      "id": 303,
+      "building": 6,
+      "floor": 7,
+      "column": 3,
+      "rooms": 2,
+      "area": 72
+    },
+    {
+      "id": 304,
+      "building": 6,
+      "floor": 7,
+      "column": 4,
+      "rooms": 3,
+      "area": 110
+    },
+    {
+      "id": 305,
+      "building": 6,
+      "floor": 8,
+      "column": 0,
+      "rooms": 3,
+      "area": 110
+    },
+    {
+      "id": 306,
+      "building": 6,
+      "floor": 8,
+      "column": 1,
+      "rooms": 2,
+      "area": 72
+    },
+    {
+      "id": 307,
+      "building": 6,
+      "floor": 8,
+      "column": 2,
+      "rooms": 1,
+      "area": 47
+    },
+    {
+      "id": 308,
+      "building": 6,
+      "floor": 8,
+      "column": 3,
+      "rooms": 2,
+      "area": 72
+    },
+    {
+      "id": 309,
+      "building": 6,
+      "floor": 8,
+      "column": 4,
+      "rooms": 3,
+      "area": 110
+    },
+    {
+      "id": 310,
+      "building": 6,
+      "floor": 9,
+      "column": 0,
+      "rooms": 3,
+      "area": 110
+    },
+    {
+      "id": 311,
+      "building": 6,
+      "floor": 9,
+      "column": 1,
+      "rooms": 2,
+      "area": 72
+    },
+    {
+      "id": 312,
+      "building": 6,
+      "floor": 9,
+      "column": 2,
+      "rooms": 1,
+      "area": 47
+    },
+    {
+      "id": 313,
+      "building": 6,
+      "floor": 9,
+      "column": 3,
+      "rooms": 2,
+      "area": 72
+    },
+    {
+      "id": 314,
+      "building": 6,
+      "floor": 9,
+      "column": 4,
+      "rooms": 3,
+      "area": 110
+    },
+    {
+      "id": 315,
+      "building": 6,
+      "floor": 10,
+      "column": 0,
+      "rooms": 3,
+      "area": 110
+    },
+    {
+      "id": 316,
+      "building": 6,
+      "floor": 10,
+      "column": 1,
+      "rooms": 2,
+      "area": 72
+    },
+    {
+      "id": 317,
+      "building": 6,
+      "floor": 10,
+      "column": 2,
+      "rooms": 1,
+      "area": 47
+    },
+    {
+      "id": 318,
+      "building": 6,
+      "floor": 10,
+      "column": 3,
+      "rooms": 2,
+      "area": 72
+    },
+    {
+      "id": 319,
+      "building": 6,
+      "floor": 10,
+      "column": 4,
+      "rooms": 3,
+      "area": 110
+    },
+    {
+      "id": 320,
+      "building": 6,
+      "floor": 11,
+      "column": 0,
+      "rooms": 3,
+      "area": 110
+    },
+    {
+      "id": 321,
+      "building": 6,
+      "floor": 11,
+      "column": 1,
+      "rooms": 2,
+      "area": 72
+    },
+    {
+      "id": 322,
+      "building": 6,
+      "floor": 11,
+      "column": 2,
+      "rooms": 1,
+      "area": 47
+    },
+    {
+      "id": 323,
+      "building": 6,
+      "floor": 11,
+      "column": 3,
+      "rooms": 2,
+      "area": 72
+    },
+    {
+      "id": 324,
+      "building": 6,
+      "floor": 11,
+      "column": 4,
+      "rooms": 3,
+      "area": 110
+    },
+    {
+      "id": 325,
+      "building": 6,
+      "floor": 12,
+      "column": 0,
+      "rooms": 3,
+      "area": 110
+    },
+    {
+      "id": 326,
+      "building": 6,
+      "floor": 12,
+      "column": 1,
+      "rooms": 2,
+      "area": 72
+    },
+    {
+      "id": 327,
+      "building": 6,
+      "floor": 12,
+      "column": 2,
+      "rooms": 1,
+      "area": 47
+    },
+    {
+      "id": 328,
+      "building": 6,
+      "floor": 12,
+      "column": 3,
+      "rooms": 2,
+      "area": 72
+    },
+    {
+      "id": 329,
+      "building": 6,
+      "floor": 12,
+      "column": 4,
+      "rooms": 3,
+      "area": 110
+    },
+    {
+      "id": 330,
+      "building": 7,
+      "floor": 2,
+      "column": 0,
+      "rooms": 3,
+      "area": 110
+    },
+    {
+      "id": 331,
+      "building": 7,
+      "floor": 2,
+      "column": 1,
+      "rooms": 2,
+      "area": 72
+    },
+    {
+      "id": 332,
+      "building": 7,
+      "floor": 2,
+      "column": 2,
+      "rooms": 1,
+      "area": 47
+    },
+    {
+      "id": 333,
+      "building": 7,
+      "floor": 2,
+      "column": 3,
+      "rooms": 2,
+      "area": 72
+    },
+    {
+      "id": 334,
+      "building": 7,
+      "floor": 2,
+      "column": 4,
+      "rooms": 3,
+      "area": 110
+    },
+    {
+      "id": 335,
+      "building": 7,
+      "floor": 3,
+      "column": 0,
+      "rooms": 3,
+      "area": 110
+    },
+    {
+      "id": 336,
+      "building": 7,
+      "floor": 3,
+      "column": 1,
+      "rooms": 2,
+      "area": 72
+    },
+    {
+      "id": 337,
+      "building": 7,
+      "floor": 3,
+      "column": 2,
+      "rooms": 1,
+      "area": 47
+    },
+    {
+      "id": 338,
+      "building": 7,
+      "floor": 3,
+      "column": 3,
+      "rooms": 2,
+      "area": 72
+    },
+    {
+      "id": 339,
+      "building": 7,
+      "floor": 3,
+      "column": 4,
+      "rooms": 3,
+      "area": 110
+    },
+    {
+      "id": 340,
+      "building": 7,
+      "floor": 4,
+      "column": 0,
+      "rooms": 3,
+      "area": 110
+    },
+    {
+      "id": 341,
+      "building": 7,
+      "floor": 4,
+      "column": 1,
+      "rooms": 2,
+      "area": 72
+    },
+    {
+      "id": 342,
+      "building": 7,
+      "floor": 4,
+      "column": 2,
+      "rooms": 1,
+      "area": 47
+    },
+    {
+      "id": 343,
+      "building": 7,
+      "floor": 4,
+      "column": 3,
+      "rooms": 2,
+      "area": 72
+    },
+    {
+      "id": 344,
+      "building": 7,
+      "floor": 4,
+      "column": 4,
+      "rooms": 3,
+      "area": 110
+    },
+    {
+      "id": 345,
+      "building": 7,
+      "floor": 5,
+      "column": 0,
+      "rooms": 3,
+      "area": 110
+    },
+    {
+      "id": 346,
+      "building": 7,
+      "floor": 5,
+      "column": 1,
+      "rooms": 2,
+      "area": 72
+    },
+    {
+      "id": 347,
+      "building": 7,
+      "floor": 5,
+      "column": 2,
+      "rooms": 1,
+      "area": 47
+    },
+    {
+      "id": 348,
+      "building": 7,
+      "floor": 5,
+      "column": 3,
+      "rooms": 2,
+      "area": 72
+    },
+    {
+      "id": 349,
+      "building": 7,
+      "floor": 5,
+      "column": 4,
+      "rooms": 3,
+      "area": 110
+    },
+    {
+      "id": 350,
+      "building": 7,
+      "floor": 6,
+      "column": 0,
+      "rooms": 3,
+      "area": 110
+    },
+    {
+      "id": 351,
+      "building": 7,
+      "floor": 6,
+      "column": 1,
+      "rooms": 2,
+      "area": 72
+    },
+    {
+      "id": 352,
+      "building": 7,
+      "floor": 6,
+      "column": 2,
+      "rooms": 1,
+      "area": 47
+    },
+    {
+      "id": 353,
+      "building": 7,
+      "floor": 6,
+      "column": 3,
+      "rooms": 2,
+      "area": 72
+    },
+    {
+      "id": 354,
+      "building": 7,
+      "floor": 6,
+      "column": 4,
+      "rooms": 3,
+      "area": 110
+    },
+    {
+      "id": 355,
+      "building": 7,
+      "floor": 7,
+      "column": 0,
+      "rooms": 3,
+      "area": 110
+    },
+    {
+      "id": 356,
+      "building": 7,
+      "floor": 7,
+      "column": 1,
+      "rooms": 2,
+      "area": 72
+    },
+    {
+      "id": 357,
+      "building": 7,
+      "floor": 7,
+      "column": 2,
+      "rooms": 1,
+      "area": 47
+    },
+    {
+      "id": 358,
+      "building": 7,
+      "floor": 7,
+      "column": 3,
+      "rooms": 2,
+      "area": 72
+    },
+    {
+      "id": 359,
+      "building": 7,
+      "floor": 7,
+      "column": 4,
+      "rooms": 3,
+      "area": 110
+    },
+    {
+      "id": 360,
+      "building": 7,
+      "floor": 8,
+      "column": 0,
+      "rooms": 3,
+      "area": 110
+    },
+    {
+      "id": 361,
+      "building": 7,
+      "floor": 8,
+      "column": 1,
+      "rooms": 2,
+      "area": 72
+    },
+    {
+      "id": 362,
+      "building": 7,
+      "floor": 8,
+      "column": 2,
+      "rooms": 1,
+      "area": 47
+    },
+    {
+      "id": 363,
+      "building": 7,
+      "floor": 8,
+      "column": 3,
+      "rooms": 2,
+      "area": 72
+    },
+    {
+      "id": 364,
+      "building": 7,
+      "floor": 8,
+      "column": 4,
+      "rooms": 3,
+      "area": 110
+    },
+    {
+      "id": 365,
+      "building": 7,
+      "floor": 9,
+      "column": 0,
+      "rooms": 3,
+      "area": 110
+    },
+    {
+      "id": 366,
+      "building": 7,
+      "floor": 9,
+      "column": 1,
+      "rooms": 2,
+      "area": 72
+    },
+    {
+      "id": 367,
+      "building": 7,
+      "floor": 9,
+      "column": 2,
+      "rooms": 1,
+      "area": 47
+    },
+    {
+      "id": 368,
+      "building": 7,
+      "floor": 9,
+      "column": 3,
+      "rooms": 2,
+      "area": 72
+    },
+    {
+      "id": 369,
+      "building": 7,
+      "floor": 9,
+      "column": 4,
+      "rooms": 3,
+      "area": 110
+    },
+    {
+      "id": 370,
+      "building": 7,
+      "floor": 10,
+      "column": 0,
+      "rooms": 3,
+      "area": 110
+    },
+    {
+      "id": 371,
+      "building": 7,
+      "floor": 10,
+      "column": 1,
+      "rooms": 2,
+      "area": 72
+    },
+    {
+      "id": 372,
+      "building": 7,
+      "floor": 10,
+      "column": 2,
+      "rooms": 1,
+      "area": 47
+    },
+    {
+      "id": 373,
+      "building": 7,
+      "floor": 10,
+      "column": 3,
+      "rooms": 2,
+      "area": 72
+    },
+    {
+      "id": 374,
+      "building": 7,
+      "floor": 10,
+      "column": 4,
+      "rooms": 3,
+      "area": 110
+    },
+    {
+      "id": 375,
+      "building": 7,
+      "floor": 11,
+      "column": 0,
+      "rooms": 3,
+      "area": 110
+    },
+    {
+      "id": 376,
+      "building": 7,
+      "floor": 11,
+      "column": 1,
+      "rooms": 2,
+      "area": 72
+    },
+    {
+      "id": 377,
+      "building": 7,
+      "floor": 11,
+      "column": 2,
+      "rooms": 1,
+      "area": 47
+    },
+    {
+      "id": 378,
+      "building": 7,
+      "floor": 11,
+      "column": 3,
+      "rooms": 2,
+      "area": 72
+    },
+    {
+      "id": 379,
+      "building": 7,
+      "floor": 11,
+      "column": 4,
+      "rooms": 3,
+      "area": 110
+    },
+    {
+      "id": 380,
+      "building": 7,
+      "floor": 12,
+      "column": 0,
+      "rooms": 3,
+      "area": 110
+    },
+    {
+      "id": 381,
+      "building": 7,
+      "floor": 12,
+      "column": 1,
+      "rooms": 2,
+      "area": 72
+    },
+    {
+      "id": 382,
+      "building": 7,
+      "floor": 12,
+      "column": 2,
+      "rooms": 1,
+      "area": 47
+    },
+    {
+      "id": 383,
+      "building": 7,
+      "floor": 12,
+      "column": 3,
+      "rooms": 2,
+      "area": 72
+    },
+    {
+      "id": 384,
+      "building": 7,
+      "floor": 12,
+      "column": 4,
+      "rooms": 3,
+      "area": 110
+    }
+  ],
+  "institutions": [
+    {
+      "name": "Институт 1",
+      "rate": 233,
+      "quota_area": 3105.133267522211,
+      "commission_flats": 40
+    },
+    {
+      "name": "Институт 2",
+      "rate": 98,
+      "quota_area": 1306.0217176702863,
+      "commission_flats": 17
+    },
+    {
+      "name": "Институт 3",
+      "rate": 76,
+      "quota_area": 1012.8331688055281,
+      "commission_flats": 13
+    },
+    {
+      "name": "Институт 4",
+      "rate": 259,
+      "quota_area": 3451.6288252714708,
+      "commission_flats": 45
+    },
+    {
+      "name": "Институт 5",
+      "rate": 140,
+      "quota_area": 1865.7453109575517,
+      "commission_flats": 24
+    },
+    {
+      "name": "Институт 6",
+      "rate": 132,
+      "quota_area": 1759.1312931885489,
+      "commission_flats": 23
+    },
+    {
+      "name": "Институт 7",
+      "rate": 127,
+      "quota_area": 1692.497532082922,
+      "commission_flats": 22
+    },
+    {
+      "name": "Институт 8",
+      "rate": 105,
+      "quota_area": 1399.3089832181638,
+      "commission_flats": 18
+    },
+    {
+      "name": "Институт 9",
+      "rate": 258,
+      "quota_area": 3438.3020730503454,
+      "commission_flats": 45
+    },
+    {
+      "name": "Институт 10",
+      "rate": 96,
+      "quota_area": 1279.3682132280355,
+      "commission_flats": 17
+    },
+    {
+      "name": "Институт 11",
+      "rate": 243,
+      "quota_area": 3238.400789733465,
+      "commission_flats": 42
+    },
+    {
+      "name": "Институт 12",
+      "rate": 259,
+      "quota_area": 3451.6288252714708,
+      "commission_flats": 45
+    }
+  ],
+  "owners": [
+    {
+      "id": 0,
+      "institution": "Институт 9",
+      "status": "доктор",
+      "weight": 1.0,
+      "rooms": 1,
+      "floor_range": [
+        2,
+        6
+      ],
+      "buildings": [
+        1,
+        5,
+        6
+      ]
+    },
+    {
+      "id": 1,
+      "institution": "Институт 1",
+      "status": "кандидат",
+      "weight": 0.8,
+      "rooms": 2,
+      "floor_range": [
+        2,
+        12
+      ],
+      "buildings": [
+        2,
+        5,
+        6
+      ]
+    },
+    {
+      "id": 2,
+      "institution": "Институт 6",
+      "status": "кандидат",
+      "weight": 0.8,
+      "rooms": 3,
+      "floor_range": [
+        4,
+        8
+      ],
+      "buildings": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "id": 3,
+      "institution": "Институт 4",
+      "status": "кандидат",
+      "weight": 0.8,
+      "rooms": 2,
+      "floor_range": [
+        2,
+        12
+      ],
+      "buildings": [
+        1,
+        3,
+        4
+      ]
+    },
+    {
+      "id": 4,
+      "institution": "Институт 9",
+      "status": "остальные",
+      "weight": 0.5,
+      "rooms": 2,
+      "floor_range": [
+        5,
+        8
+      ],
+      "buildings": [
+        1,
+        4,
+        5
+      ]
+    },
+    {
+      "id": 5,
+      "institution": "Институт 9",
+      "status": "доктор",
+      "weight": 1.0,
+      "rooms": 1,
+      "floor_range": [
+        7,
+        11
+      ],
+      "buildings": [
+        1,
+        2,
+        7
+      ]
+    },
+    {
+      "id": 6,
+      "institution": "Институт 11",
+      "status": "кандидат",
+      "weight": 0.8,
+      "rooms": 1,
+      "floor_range": [
+        2,
+        12
+      ],
+      "buildings": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "id": 7,
+      "institution": "Институт 9",
+      "status": "доктор",
+      "weight": 1.0,
+      "rooms": 2,
+      "floor_range": [
+        7,
+        9
+      ],
+      "buildings": [
+        2,
+        4,
+        7
+      ]
+    },
+    {
+      "id": 8,
+      "institution": "Институт 11",
+      "status": "остальные",
+      "weight": 0.5,
+      "rooms": 1,
+      "floor_range": [
+        5,
+        8
+      ],
+      "buildings": [
+        3,
+        4,
+        7
+      ]
+    },
+    {
+      "id": 9,
+      "institution": "Институт 9",
+      "status": "директор",
+      "weight": 0.9,
+      "rooms": 3,
+      "floor_range": [
+        2,
+        12
+      ],
+      "buildings": [
+        2,
+        3,
+        6
+      ]
+    },
+    {
+      "id": 10,
+      "institution": "Институт 8",
+      "status": "остальные",
+      "weight": 0.5,
+      "rooms": 2,
+      "floor_range": [
+        2,
+        12
+      ],
+      "buildings": [
+        2,
+        3,
+        6
+      ]
+    },
+    {
+      "id": 11,
+      "institution": "Институт 1",
+      "status": "доктор",
+      "weight": 1.0,
+      "rooms": 1,
+      "floor_range": [
+        2,
+        12
+      ],
+      "buildings": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "id": 12,
+      "institution": "Институт 6",
+      "status": "доктор",
+      "weight": 1.0,
+      "rooms": 1,
+      "floor_range": [
+        2,
+        12
+      ],
+      "buildings": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "id": 13,
+      "institution": "Институт 12",
+      "status": "остальные",
+      "weight": 0.5,
+      "rooms": 1,
+      "floor_range": [
+        2,
+        12
+      ],
+      "buildings": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "id": 14,
+      "institution": "Институт 8",
+      "status": "кандидат",
+      "weight": 0.8,
+      "rooms": 2,
+      "floor_range": [
+        4,
+        7
+      ],
+      "buildings": [
+        2,
+        4,
+        7
+      ]
+    },
+    {
+      "id": 15,
+      "institution": "Институт 7",
+      "status": "кандидат",
+      "weight": 0.8,
+      "rooms": 2,
+      "floor_range": [
+        2,
+        12
+      ],
+      "buildings": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "id": 16,
+      "institution": "Институт 3",
+      "status": "директор",
+      "weight": 0.9,
+      "rooms": 1,
+      "floor_range": [
+        2,
+        12
+      ],
+      "buildings": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "id": 17,
+      "institution": "Институт 12",
+      "status": "директор",
+      "weight": 0.9,
+      "rooms": 2,
+      "floor_range": [
+        3,
+        4
+      ],
+      "buildings": [
+        2,
+        3,
+        7
+      ]
+    },
+    {
+      "id": 18,
+      "institution": "Институт 10",
+      "status": "остальные",
+      "weight": 0.5,
+      "rooms": 3,
+      "floor_range": [
+        2,
+        12
+      ],
+      "buildings": [
+        2,
+        4,
+        7
+      ]
+    },
+    {
+      "id": 19,
+      "institution": "Институт 3",
+      "status": "директор",
+      "weight": 0.9,
+      "rooms": 2,
+      "floor_range": [
+        2,
+        12
+      ],
+      "buildings": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "id": 20,
+      "institution": "Институт 11",
+      "status": "директор",
+      "weight": 0.9,
+      "rooms": 2,
+      "floor_range": [
+        2,
+        12
+      ],
+      "buildings": [
+        3,
+        6,
+        7
+      ]
+    },
+    {
+      "id": 21,
+      "institution": "Институт 7",
+      "status": "кандидат",
+      "weight": 0.8,
+      "rooms": 1,
+      "floor_range": [
+        2,
+        12
+      ],
+      "buildings": [
+        2,
+        5,
+        7
+      ]
+    },
+    {
+      "id": 22,
+      "institution": "Институт 1",
+      "status": "остальные",
+      "weight": 0.5,
+      "rooms": 1,
+      "floor_range": [
+        2,
+        12
+      ],
+      "buildings": [
+        1,
+        3,
+        7
+      ]
+    },
+    {
+      "id": 23,
+      "institution": "Институт 4",
+      "status": "директор",
+      "weight": 0.9,
+      "rooms": 2,
+      "floor_range": [
+        2,
+        12
+      ],
+      "buildings": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "id": 24,
+      "institution": "Институт 8",
+      "status": "кандидат",
+      "weight": 0.8,
+      "rooms": 2,
+      "floor_range": [
+        5,
+        9
+      ],
+      "buildings": [
+        1,
+        4,
+        7
+      ]
+    },
+    {
+      "id": 25,
+      "institution": "Институт 11",
+      "status": "доктор",
+      "weight": 1.0,
+      "rooms": 2,
+      "floor_range": [
+        3,
+        6
+      ],
+      "buildings": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "id": 26,
+      "institution": "Институт 4",
+      "status": "кандидат",
+      "weight": 0.8,
+      "rooms": 2,
+      "floor_range": [
+        2,
+        12
+      ],
+      "buildings": [
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "id": 27,
+      "institution": "Институт 1",
+      "status": "остальные",
+      "weight": 0.5,
+      "rooms": 3,
+      "floor_range": [
+        2,
+        12
+      ],
+      "buildings": [
+        1,
+        5,
+        6
+      ]
+    },
+    {
+      "id": 28,
+      "institution": "Институт 12",
+      "status": "остальные",
+      "weight": 0.5,
+      "rooms": 1,
+      "floor_range": [
+        8,
+        9
+      ],
+      "buildings": [
+        1,
+        2,
+        4
+      ]
+    },
+    {
+      "id": 29,
+      "institution": "Институт 4",
+      "status": "остальные",
+      "weight": 0.5,
+      "rooms": 2,
+      "floor_range": [
+        5,
+        8
+      ],
+      "buildings": [
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "id": 30,
+      "institution": "Институт 12",
+      "status": "директор",
+      "weight": 0.9,
+      "rooms": 2,
+      "floor_range": [
+        6,
+        10
+      ],
+      "buildings": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "id": 31,
+      "institution": "Институт 12",
+      "status": "директор",
+      "weight": 0.9,
+      "rooms": 1,
+      "floor_range": [
+        2,
+        12
+      ],
+      "buildings": [
+        1,
+        2,
+        7
+      ]
+    },
+    {
+      "id": 32,
+      "institution": "Институт 9",
+      "status": "кандидат",
+      "weight": 0.8,
+      "rooms": 1,
+      "floor_range": [
+        11,
+        12
+      ],
+      "buildings": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "id": 33,
+      "institution": "Институт 1",
+      "status": "директор",
+      "weight": 0.9,
+      "rooms": 2,
+      "floor_range": [
+        3,
+        7
+      ],
+      "buildings": [
+        2,
+        3,
+        7
+      ]
+    },
+    {
+      "id": 34,
+      "institution": "Институт 9",
+      "status": "кандидат",
+      "weight": 0.8,
+      "rooms": 1,
+      "floor_range": [
+        6,
+        10
+      ],
+      "buildings": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "id": 35,
+      "institution": "Институт 12",
+      "status": "остальные",
+      "weight": 0.5,
+      "rooms": 1,
+      "floor_range": [
+        2,
+        12
+      ],
+      "buildings": [
+        2,
+        3,
+        7
+      ]
+    },
+    {
+      "id": 36,
+      "institution": "Институт 12",
+      "status": "директор",
+      "weight": 0.9,
+      "rooms": 1,
+      "floor_range": [
+        2,
+        12
+      ],
+      "buildings": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "id": 37,
+      "institution": "Институт 9",
+      "status": "остальные",
+      "weight": 0.5,
+      "rooms": 2,
+      "floor_range": [
+        2,
+        12
+      ],
+      "buildings": [
+        3,
+        5,
+        7
+      ]
+    },
+    {
+      "id": 38,
+      "institution": "Институт 1",
+      "status": "остальные",
+      "weight": 0.5,
+      "rooms": 1,
+      "floor_range": [
+        2,
+        12
+      ],
+      "buildings": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "id": 39,
+      "institution": "Институт 2",
+      "status": "кандидат",
+      "weight": 0.8,
+      "rooms": 1,
+      "floor_range": [
+        2,
+        12
+      ],
+      "buildings": [
+        3,
+        6,
+        7
+      ]
+    },
+    {
+      "id": 40,
+      "institution": "Институт 4",
+      "status": "остальные",
+      "weight": 0.5,
+      "rooms": 1,
+      "floor_range": [
+        2,
+        12
+      ],
+      "buildings": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "id": 41,
+      "institution": "Институт 1",
+      "status": "директор",
+      "weight": 0.9,
+      "rooms": 1,
+      "floor_range": [
+        6,
+        10
+      ],
+      "buildings": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "id": 42,
+      "institution": "Институт 10",
+      "status": "директор",
+      "weight": 0.9,
+      "rooms": 1,
+      "floor_range": [
+        2,
+        12
+      ],
+      "buildings": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "id": 43,
+      "institution": "Институт 2",
+      "status": "доктор",
+      "weight": 1.0,
+      "rooms": 1,
+      "floor_range": [
+        7,
+        8
+      ],
+      "buildings": [
+        1,
+        2,
+        4
+      ]
+    },
+    {
+      "id": 44,
+      "institution": "Институт 4",
+      "status": "кандидат",
+      "weight": 0.8,
+      "rooms": 1,
+      "floor_range": [
+        2,
+        12
+      ],
+      "buildings": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "id": 45,
+      "institution": "Институт 6",
+      "status": "директор",
+      "weight": 0.9,
+      "rooms": 1,
+      "floor_range": [
+        2,
+        12
+      ],
+      "buildings": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "id": 46,
+      "institution": "Институт 12",
+      "status": "остальные",
+      "weight": 0.5,
+      "rooms": 3,
+      "floor_range": [
+        2,
+        12
+      ],
+      "buildings": [
+        3,
+        4,
+        6
+      ]
+    },
+    {
+      "id": 47,
+      "institution": "Институт 11",
+      "status": "остальные",
+      "weight": 0.5,
+      "rooms": 1,
+      "floor_range": [
+        9,
+        10
+      ],
+      "buildings": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "id": 48,
+      "institution": "Институт 4",
+      "status": "остальные",
+      "weight": 0.5,
+      "rooms": 2,
+      "floor_range": [
+        8,
+        10
+      ],
+      "buildings": [
+        2,
+        6,
+        7
+      ]
+    },
+    {
+      "id": 49,
+      "institution": "Институт 4",
+      "status": "остальные",
+      "weight": 0.5,
+      "rooms": 3,
+      "floor_range": [
+        2,
+        12
+      ],
+      "buildings": [
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "id": 50,
+      "institution": "Институт 11",
+      "status": "директор",
+      "weight": 0.9,
+      "rooms": 1,
+      "floor_range": [
+        2,
+        5
+      ],
+      "buildings": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "id": 51,
+      "institution": "Институт 1",
+      "status": "директор",
+      "weight": 0.9,
+      "rooms": 2,
+      "floor_range": [
+        6,
+        8
+      ],
+      "buildings": [
+        1,
+        5,
+        7
+      ]
+    },
+    {
+      "id": 52,
+      "institution": "Институт 1",
+      "status": "директор",
+      "weight": 0.9,
+      "rooms": 2,
+      "floor_range": [
+        2,
+        12
+      ],
+      "buildings": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "id": 53,
+      "institution": "Институт 12",
+      "status": "остальные",
+      "weight": 0.5,
+      "rooms": 1,
+      "floor_range": [
+        6,
+        7
+      ],
+      "buildings": [
+        3,
+        5,
+        6
+      ]
+    },
+    {
+      "id": 54,
+      "institution": "Институт 7",
+      "status": "директор",
+      "weight": 0.9,
+      "rooms": 1,
+      "floor_range": [
+        2,
+        12
+      ],
+      "buildings": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "id": 55,
+      "institution": "Институт 3",
+      "status": "директор",
+      "weight": 0.9,
+      "rooms": 1,
+      "floor_range": [
+        8,
+        11
+      ],
+      "buildings": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "id": 56,
+      "institution": "Институт 8",
+      "status": "доктор",
+      "weight": 1.0,
+      "rooms": 1,
+      "floor_range": [
+        2,
+        12
+      ],
+      "buildings": [
+        3,
+        5,
+        7
+      ]
+    },
+    {
+      "id": 57,
+      "institution": "Институт 6",
+      "status": "кандидат",
+      "weight": 0.8,
+      "rooms": 2,
+      "floor_range": [
+        2,
+        12
+      ],
+      "buildings": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "id": 58,
+      "institution": "Институт 3",
+      "status": "доктор",
+      "weight": 1.0,
+      "rooms": 2,
+      "floor_range": [
+        6,
+        8
+      ],
+      "buildings": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "id": 59,
+      "institution": "Институт 4",
+      "status": "кандидат",
+      "weight": 0.8,
+      "rooms": 1,
+      "floor_range": [
+        2,
+        12
+      ],
+      "buildings": [
+        1,
+        4,
+        5
+      ]
+    },
+    {
+      "id": 60,
+      "institution": "Институт 12",
+      "status": "директор",
+      "weight": 0.9,
+      "rooms": 2,
+      "floor_range": [
+        2,
+        12
+      ],
+      "buildings": [
+        2,
+        4,
+        6
+      ]
+    },
+    {
+      "id": 61,
+      "institution": "Институт 1",
+      "status": "остальные",
+      "weight": 0.5,
+      "rooms": 2,
+      "floor_range": [
+        2,
+        12
+      ],
+      "buildings": [
+        2,
+        4,
+        6
+      ]
+    },
+    {
+      "id": 62,
+      "institution": "Институт 9",
+      "status": "директор",
+      "weight": 0.9,
+      "rooms": 2,
+      "floor_range": [
+        9,
+        11
+      ],
+      "buildings": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "id": 63,
+      "institution": "Институт 9",
+      "status": "остальные",
+      "weight": 0.5,
+      "rooms": 2,
+      "floor_range": [
+        2,
+        12
+      ],
+      "buildings": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "id": 64,
+      "institution": "Институт 9",
+      "status": "остальные",
+      "weight": 0.5,
+      "rooms": 2,
+      "floor_range": [
+        2,
+        12
+      ],
+      "buildings": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "id": 65,
+      "institution": "Институт 12",
+      "status": "остальные",
+      "weight": 0.5,
+      "rooms": 2,
+      "floor_range": [
+        2,
+        12
+      ],
+      "buildings": [
+        2,
+        3,
+        6
+      ]
+    },
+    {
+      "id": 66,
+      "institution": "Институт 7",
+      "status": "директор",
+      "weight": 0.9,
+      "rooms": 1,
+      "floor_range": [
+        4,
+        5
+      ],
+      "buildings": [
+        2,
+        3,
+        7
+      ]
+    },
+    {
+      "id": 67,
+      "institution": "Институт 2",
+      "status": "директор",
+      "weight": 0.9,
+      "rooms": 1,
+      "floor_range": [
+        2,
+        12
+      ],
+      "buildings": [
+        3,
+        4,
+        7
+      ]
+    },
+    {
+      "id": 68,
+      "institution": "Институт 6",
+      "status": "кандидат",
+      "weight": 0.8,
+      "rooms": 2,
+      "floor_range": [
+        2,
+        12
+      ],
+      "buildings": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "id": 69,
+      "institution": "Институт 9",
+      "status": "остальные",
+      "weight": 0.5,
+      "rooms": 2,
+      "floor_range": [
+        2,
+        12
+      ],
+      "buildings": [
+        1,
+        3,
+        6
+      ]
+    },
+    {
+      "id": 70,
+      "institution": "Институт 11",
+      "status": "остальные",
+      "weight": 0.5,
+      "rooms": 2,
+      "floor_range": [
+        2,
+        12
+      ],
+      "buildings": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "id": 71,
+      "institution": "Институт 9",
+      "status": "кандидат",
+      "weight": 0.8,
+      "rooms": 1,
+      "floor_range": [
+        2,
+        12
+      ],
+      "buildings": [
+        1,
+        3,
+        4
+      ]
+    },
+    {
+      "id": 72,
+      "institution": "Институт 11",
+      "status": "остальные",
+      "weight": 0.5,
+      "rooms": 3,
+      "floor_range": [
+        2,
+        12
+      ],
+      "buildings": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "id": 73,
+      "institution": "Институт 8",
+      "status": "остальные",
+      "weight": 0.5,
+      "rooms": 2,
+      "floor_range": [
+        3,
+        7
+      ],
+      "buildings": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "id": 74,
+      "institution": "Институт 11",
+      "status": "кандидат",
+      "weight": 0.8,
+      "rooms": 1,
+      "floor_range": [
+        2,
+        12
+      ],
+      "buildings": [
+        3,
+        4,
+        6
+      ]
+    },
+    {
+      "id": 75,
+      "institution": "Институт 5",
+      "status": "остальные",
+      "weight": 0.5,
+      "rooms": 3,
+      "floor_range": [
+        2,
+        12
+      ],
+      "buildings": [
+        1,
+        4,
+        7
+      ]
+    },
+    {
+      "id": 76,
+      "institution": "Институт 1",
+      "status": "остальные",
+      "weight": 0.5,
+      "rooms": 1,
+      "floor_range": [
+        2,
+        12
+      ],
+      "buildings": [
+        1,
+        6,
+        7
+      ]
+    },
+    {
+      "id": 77,
+      "institution": "Институт 3",
+      "status": "доктор",
+      "weight": 1.0,
+      "rooms": 1,
+      "floor_range": [
+        2,
+        12
+      ],
+      "buildings": [
+        1,
+        5,
+        6
+      ]
+    },
+    {
+      "id": 78,
+      "institution": "Институт 7",
+      "status": "кандидат",
+      "weight": 0.8,
+      "rooms": 1,
+      "floor_range": [
+        2,
+        12
+      ],
+      "buildings": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "id": 79,
+      "institution": "Институт 10",
+      "status": "остальные",
+      "weight": 0.5,
+      "rooms": 1,
+      "floor_range": [
+        2,
+        12
+      ],
+      "buildings": [
+        1,
+        3,
+        5
+      ]
+    },
+    {
+      "id": 80,
+      "institution": "Институт 12",
+      "status": "директор",
+      "weight": 0.9,
+      "rooms": 3,
+      "floor_range": [
+        3,
+        6
+      ],
+      "buildings": [
+        2,
+        5,
+        6
+      ]
+    },
+    {
+      "id": 81,
+      "institution": "Институт 11",
+      "status": "директор",
+      "weight": 0.9,
+      "rooms": 1,
+      "floor_range": [
+        2,
+        12
+      ],
+      "buildings": [
+        1,
+        3,
+        6
+      ]
+    },
+    {
+      "id": 82,
+      "institution": "Институт 5",
+      "status": "остальные",
+      "weight": 0.5,
+      "rooms": 3,
+      "floor_range": [
+        2,
+        12
+      ],
+      "buildings": [
+        3,
+        4,
+        6
+      ]
+    },
+    {
+      "id": 83,
+      "institution": "Институт 6",
+      "status": "остальные",
+      "weight": 0.5,
+      "rooms": 3,
+      "floor_range": [
+        2,
+        12
+      ],
+      "buildings": [
+        4,
+        5,
+        7
+      ]
+    },
+    {
+      "id": 84,
+      "institution": "Институт 11",
+      "status": "директор",
+      "weight": 0.9,
+      "rooms": 1,
+      "floor_range": [
+        6,
+        10
+      ],
+      "buildings": [
+        1,
+        3,
+        4
+      ]
+    },
+    {
+      "id": 85,
+      "institution": "Институт 9",
+      "status": "директор",
+      "weight": 0.9,
+      "rooms": 1,
+      "floor_range": [
+        7,
+        9
+      ],
+      "buildings": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "id": 86,
+      "institution": "Институт 11",
+      "status": "директор",
+      "weight": 0.9,
+      "rooms": 3,
+      "floor_range": [
+        10,
+        11
+      ],
+      "buildings": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "id": 87,
+      "institution": "Институт 12",
+      "status": "доктор",
+      "weight": 1.0,
+      "rooms": 2,
+      "floor_range": [
+        2,
+        12
+      ],
+      "buildings": [
+        2,
+        4,
+        7
+      ]
+    },
+    {
+      "id": 88,
+      "institution": "Институт 7",
+      "status": "остальные",
+      "weight": 0.5,
+      "rooms": 1,
+      "floor_range": [
+        2,
+        12
+      ],
+      "buildings": [
+        2,
+        3,
+        6
+      ]
+    },
+    {
+      "id": 89,
+      "institution": "Институт 5",
+      "status": "директор",
+      "weight": 0.9,
+      "rooms": 1,
+      "floor_range": [
+        2,
+        12
+      ],
+      "buildings": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "id": 90,
+      "institution": "Институт 5",
+      "status": "директор",
+      "weight": 0.9,
+      "rooms": 1,
+      "floor_range": [
+        5,
+        7
+      ],
+      "buildings": [
+        2,
+        3,
+        6
+      ]
+    },
+    {
+      "id": 91,
+      "institution": "Институт 4",
+      "status": "директор",
+      "weight": 0.9,
+      "rooms": 2,
+      "floor_range": [
+        2,
+        12
+      ],
+      "buildings": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "id": 92,
+      "institution": "Институт 4",
+      "status": "кандидат",
+      "weight": 0.8,
+      "rooms": 1,
+      "floor_range": [
+        2,
+        12
+      ],
+      "buildings": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "id": 93,
+      "institution": "Институт 2",
+      "status": "доктор",
+      "weight": 1.0,
+      "rooms": 1,
+      "floor_range": [
+        11,
+        12
+      ],
+      "buildings": [
+        2,
+        4,
+        6
+      ]
+    },
+    {
+      "id": 94,
+      "institution": "Институт 4",
+      "status": "директор",
+      "weight": 0.9,
+      "rooms": 1,
+      "floor_range": [
+        2,
+        6
+      ],
+      "buildings": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "id": 95,
+      "institution": "Институт 11",
+      "status": "директор",
+      "weight": 0.9,
+      "rooms": 1,
+      "floor_range": [
+        6,
+        8
+      ],
+      "buildings": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "id": 96,
+      "institution": "Институт 1",
+      "status": "кандидат",
+      "weight": 0.8,
+      "rooms": 2,
+      "floor_range": [
+        2,
+        12
+      ],
+      "buildings": [
+        2,
+        5,
+        7
+      ]
+    },
+    {
+      "id": 97,
+      "institution": "Институт 5",
+      "status": "остальные",
+      "weight": 0.5,
+      "rooms": 1,
+      "floor_range": [
+        2,
+        12
+      ],
+      "buildings": [
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "id": 98,
+      "institution": "Институт 9",
+      "status": "остальные",
+      "weight": 0.5,
+      "rooms": 3,
+      "floor_range": [
+        10,
+        12
+      ],
+      "buildings": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "id": 99,
+      "institution": "Институт 1",
+      "status": "доктор",
+      "weight": 1.0,
+      "rooms": 2,
+      "floor_range": [
+        9,
+        12
+      ],
+      "buildings": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "id": 100,
+      "institution": "Институт 1",
+      "status": "кандидат",
+      "weight": 0.8,
+      "rooms": 1,
+      "floor_range": [
+        2,
+        12
+      ],
+      "buildings": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "id": 101,
+      "institution": "Институт 11",
+      "status": "кандидат",
+      "weight": 0.8,
+      "rooms": 1,
+      "floor_range": [
+        6,
+        8
+      ],
+      "buildings": [
+        2,
+        3,
+        7
+      ]
+    },
+    {
+      "id": 102,
+      "institution": "Институт 9",
+      "status": "остальные",
+      "weight": 0.5,
+      "rooms": 3,
+      "floor_range": [
+        2,
+        12
+      ],
+      "buildings": [
+        3,
+        4,
+        6
+      ]
+    },
+    {
+      "id": 103,
+      "institution": "Институт 12",
+      "status": "директор",
+      "weight": 0.9,
+      "rooms": 2,
+      "floor_range": [
+        2,
+        12
+      ],
+      "buildings": [
+        1,
+        3,
+        4
+      ]
+    },
+    {
+      "id": 104,
+      "institution": "Институт 1",
+      "status": "кандидат",
+      "weight": 0.8,
+      "rooms": 2,
+      "floor_range": [
+        2,
+        12
+      ],
+      "buildings": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "id": 105,
+      "institution": "Институт 1",
+      "status": "остальные",
+      "weight": 0.5,
+      "rooms": 3,
+      "floor_range": [
+        2,
+        12
+      ],
+      "buildings": [
+        2,
+        4,
+        7
+      ]
+    },
+    {
+      "id": 106,
+      "institution": "Институт 6",
+      "status": "кандидат",
+      "weight": 0.8,
+      "rooms": 3,
+      "floor_range": [
+        2,
+        12
+      ],
+      "buildings": [
+        1,
+        4,
+        7
+      ]
+    },
+    {
+      "id": 107,
+      "institution": "Институт 6",
+      "status": "директор",
+      "weight": 0.9,
+      "rooms": 1,
+      "floor_range": [
+        8,
+        12
+      ],
+      "buildings": [
+        4,
+        6,
+        7
+      ]
+    },
+    {
+      "id": 108,
+      "institution": "Институт 11",
+      "status": "доктор",
+      "weight": 1.0,
+      "rooms": 1,
+      "floor_range": [
+        2,
+        12
+      ],
+      "buildings": [
+        1,
+        4,
+        5
+      ]
+    },
+    {
+      "id": 109,
+      "institution": "Институт 1",
+      "status": "остальные",
+      "weight": 0.5,
+      "rooms": 2,
+      "floor_range": [
+        2,
+        12
+      ],
+      "buildings": [
+        3,
+        5,
+        7
+      ]
+    },
+    {
+      "id": 110,
+      "institution": "Институт 9",
+      "status": "остальные",
+      "weight": 0.5,
+      "rooms": 1,
+      "floor_range": [
+        4,
+        6
+      ],
+      "buildings": [
+        3,
+        4,
+        6
+      ]
+    },
+    {
+      "id": 111,
+      "institution": "Институт 4",
+      "status": "доктор",
+      "weight": 1.0,
+      "rooms": 2,
+      "floor_range": [
+        2,
+        12
+      ],
+      "buildings": [
+        1,
+        4,
+        7
+      ]
+    },
+    {
+      "id": 112,
+      "institution": "Институт 9",
+      "status": "кандидат",
+      "weight": 0.8,
+      "rooms": 3,
+      "floor_range": [
+        2,
+        12
+      ],
+      "buildings": [
+        3,
+        4,
+        6
+      ]
+    },
+    {
+      "id": 113,
+      "institution": "Институт 12",
+      "status": "кандидат",
+      "weight": 0.8,
+      "rooms": 2,
+      "floor_range": [
+        2,
+        12
+      ],
+      "buildings": [
+        2,
+        5,
+        7
+      ]
+    },
+    {
+      "id": 114,
+      "institution": "Институт 4",
+      "status": "остальные",
+      "weight": 0.5,
+      "rooms": 2,
+      "floor_range": [
+        2,
+        12
+      ],
+      "buildings": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "id": 115,
+      "institution": "Институт 11",
+      "status": "кандидат",
+      "weight": 0.8,
+      "rooms": 1,
+      "floor_range": [
+        2,
+        12
+      ],
+      "buildings": [
+        2,
+        4,
+        6
+      ]
+    },
+    {
+      "id": 116,
+      "institution": "Институт 7",
+      "status": "директор",
+      "weight": 0.9,
+      "rooms": 2,
+      "floor_range": [
+        2,
+        12
+      ],
+      "buildings": [
+        2,
+        3,
+        6
+      ]
+    },
+    {
+      "id": 117,
+      "institution": "Институт 4",
+      "status": "остальные",
+      "weight": 0.5,
+      "rooms": 1,
+      "floor_range": [
+        2,
+        12
+      ],
+      "buildings": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "id": 118,
+      "institution": "Институт 11",
+      "status": "директор",
+      "weight": 0.9,
+      "rooms": 2,
+      "floor_range": [
+        2,
+        12
+      ],
+      "buildings": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "id": 119,
+      "institution": "Институт 7",
+      "status": "доктор",
+      "weight": 1.0,
+      "rooms": 2,
+      "floor_range": [
+        2,
+        6
+      ],
+      "buildings": [
+        1,
+        4,
+        7
+      ]
+    },
+    {
+      "id": 120,
+      "institution": "Институт 10",
+      "status": "директор",
+      "weight": 0.9,
+      "rooms": 2,
+      "floor_range": [
+        2,
+        12
+      ],
+      "buildings": [
+        3,
+        4,
+        6
+      ]
+    },
+    {
+      "id": 121,
+      "institution": "Институт 5",
+      "status": "доктор",
+      "weight": 1.0,
+      "rooms": 1,
+      "floor_range": [
+        2,
+        12
+      ],
+      "buildings": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "id": 122,
+      "institution": "Институт 12",
+      "status": "директор",
+      "weight": 0.9,
+      "rooms": 3,
+      "floor_range": [
+        5,
+        8
+      ],
+      "buildings": [
+        1,
+        5,
+        7
+      ]
+    },
+    {
+      "id": 123,
+      "institution": "Институт 10",
+      "status": "директор",
+      "weight": 0.9,
+      "rooms": 1,
+      "floor_range": [
+        2,
+        12
+      ],
+      "buildings": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "id": 124,
+      "institution": "Институт 6",
+      "status": "директор",
+      "weight": 0.9,
+      "rooms": 3,
+      "floor_range": [
+        3,
+        7
+      ],
+      "buildings": [
+        1,
+        3,
+        7
+      ]
+    },
+    {
+      "id": 125,
+      "institution": "Институт 4",
+      "status": "директор",
+      "weight": 0.9,
+      "rooms": 2,
+      "floor_range": [
+        2,
+        12
+      ],
+      "buildings": [
+        1,
+        2,
+        5
+      ]
+    },
+    {
+      "id": 126,
+      "institution": "Институт 9",
+      "status": "кандидат",
+      "weight": 0.8,
+      "rooms": 3,
+      "floor_range": [
+        2,
+        12
+      ],
+      "buildings": [
+        3,
+        4,
+        6
+      ]
+    },
+    {
+      "id": 127,
+      "institution": "Институт 9",
+      "status": "остальные",
+      "weight": 0.5,
+      "rooms": 2,
+      "floor_range": [
+        2,
+        12
+      ],
+      "buildings": [
+        1,
+        2,
+        5
+      ]
+    },
+    {
+      "id": 128,
+      "institution": "Институт 5",
+      "status": "директор",
+      "weight": 0.9,
+      "rooms": 2,
+      "floor_range": [
+        8,
+        12
+      ],
+      "buildings": [
+        3,
+        4,
+        7
+      ]
+    },
+    {
+      "id": 129,
+      "institution": "Институт 7",
+      "status": "кандидат",
+      "weight": 0.8,
+      "rooms": 2,
+      "floor_range": [
+        2,
+        12
+      ],
+      "buildings": [
+        1,
+        3,
+        6
+      ]
+    },
+    {
+      "id": 130,
+      "institution": "Институт 9",
+      "status": "кандидат",
+      "weight": 0.8,
+      "rooms": 2,
+      "floor_range": [
+        2,
+        12
+      ],
+      "buildings": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "id": 131,
+      "institution": "Институт 1",
+      "status": "директор",
+      "weight": 0.9,
+      "rooms": 2,
+      "floor_range": [
+        7,
+        9
+      ],
+      "buildings": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "id": 132,
+      "institution": "Институт 4",
+      "status": "кандидат",
+      "weight": 0.8,
+      "rooms": 1,
+      "floor_range": [
+        2,
+        12
+      ],
+      "buildings": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "id": 133,
+      "institution": "Институт 9",
+      "status": "кандидат",
+      "weight": 0.8,
+      "rooms": 1,
+      "floor_range": [
+        2,
+        6
+      ],
+      "buildings": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "id": 134,
+      "institution": "Институт 9",
+      "status": "остальные",
+      "weight": 0.5,
+      "rooms": 1,
+      "floor_range": [
+        6,
+        9
+      ],
+      "buildings": [
+        2,
+        4,
+        6
+      ]
+    },
+    {
+      "id": 135,
+      "institution": "Институт 11",
+      "status": "кандидат",
+      "weight": 0.8,
+      "rooms": 3,
+      "floor_range": [
+        2,
+        12
+      ],
+      "buildings": [
+        3,
+        6,
+        7
+      ]
+    },
+    {
+      "id": 136,
+      "institution": "Институт 7",
+      "status": "доктор",
+      "weight": 1.0,
+      "rooms": 2,
+      "floor_range": [
+        2,
+        12
+      ],
+      "buildings": [
+        4,
+        6,
+        7
+      ]
+    },
+    {
+      "id": 137,
+      "institution": "Институт 11",
+      "status": "директор",
+      "weight": 0.9,
+      "rooms": 2,
+      "floor_range": [
+        8,
+        11
+      ],
+      "buildings": [
+        1,
+        4,
+        5
+      ]
+    },
+    {
+      "id": 138,
+      "institution": "Институт 11",
+      "status": "остальные",
+      "weight": 0.5,
+      "rooms": 1,
+      "floor_range": [
+        3,
+        5
+      ],
+      "buildings": [
+        1,
+        5,
+        6
+      ]
+    },
+    {
+      "id": 139,
+      "institution": "Институт 9",
+      "status": "директор",
+      "weight": 0.9,
+      "rooms": 2,
+      "floor_range": [
+        2,
+        3
+      ],
+      "buildings": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "id": 140,
+      "institution": "Институт 4",
+      "status": "директор",
+      "weight": 0.9,
+      "rooms": 1,
+      "floor_range": [
+        4,
+        8
+      ],
+      "buildings": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "id": 141,
+      "institution": "Институт 9",
+      "status": "остальные",
+      "weight": 0.5,
+      "rooms": 3,
+      "floor_range": [
+        2,
+        12
+      ],
+      "buildings": [
+        2,
+        6,
+        7
+      ]
+    },
+    {
+      "id": 142,
+      "institution": "Институт 9",
+      "status": "остальные",
+      "weight": 0.5,
+      "rooms": 2,
+      "floor_range": [
+        5,
+        8
+      ],
+      "buildings": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "id": 143,
+      "institution": "Институт 6",
+      "status": "остальные",
+      "weight": 0.5,
+      "rooms": 3,
+      "floor_range": [
+        2,
+        12
+      ],
+      "buildings": [
+        3,
+        5,
+        6
+      ]
+    },
+    {
+      "id": 144,
+      "institution": "Институт 9",
+      "status": "доктор",
+      "weight": 1.0,
+      "rooms": 1,
+      "floor_range": [
+        2,
+        12
+      ],
+      "buildings": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "id": 145,
+      "institution": "Институт 11",
+      "status": "доктор",
+      "weight": 1.0,
+      "rooms": 1,
+      "floor_range": [
+        2,
+        12
+      ],
+      "buildings": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "id": 146,
+      "institution": "Институт 1",
+      "status": "директор",
+      "weight": 0.9,
+      "rooms": 3,
+      "floor_range": [
+        5,
+        7
+      ],
+      "buildings": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "id": 147,
+      "institution": "Институт 11",
+      "status": "кандидат",
+      "weight": 0.8,
+      "rooms": 2,
+      "floor_range": [
+        2,
+        12
+      ],
+      "buildings": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "id": 148,
+      "institution": "Институт 4",
+      "status": "остальные",
+      "weight": 0.5,
+      "rooms": 3,
+      "floor_range": [
+        2,
+        12
+      ],
+      "buildings": [
+        1,
+        2,
+        7
+      ]
+    },
+    {
+      "id": 149,
+      "institution": "Институт 1",
+      "status": "доктор",
+      "weight": 1.0,
+      "rooms": 2,
+      "floor_range": [
+        8,
+        10
+      ],
+      "buildings": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "id": 150,
+      "institution": "Институт 8",
+      "status": "остальные",
+      "weight": 0.5,
+      "rooms": 2,
+      "floor_range": [
+        2,
+        12
+      ],
+      "buildings": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "id": 151,
+      "institution": "Институт 1",
+      "status": "директор",
+      "weight": 0.9,
+      "rooms": 3,
+      "floor_range": [
+        2,
+        3
+      ],
+      "buildings": [
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "id": 152,
+      "institution": "Институт 12",
+      "status": "остальные",
+      "weight": 0.5,
+      "rooms": 2,
+      "floor_range": [
+        2,
+        12
+      ],
+      "buildings": [
+        1,
+        4,
+        6
+      ]
+    },
+    {
+      "id": 153,
+      "institution": "Институт 4",
+      "status": "кандидат",
+      "weight": 0.8,
+      "rooms": 1,
+      "floor_range": [
+        2,
+        12
+      ],
+      "buildings": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "id": 154,
+      "institution": "Институт 10",
+      "status": "директор",
+      "weight": 0.9,
+      "rooms": 2,
+      "floor_range": [
+        10,
+        11
+      ],
+      "buildings": [
+        4,
+        5,
+        7
+      ]
+    },
+    {
+      "id": 155,
+      "institution": "Институт 10",
+      "status": "кандидат",
+      "weight": 0.8,
+      "rooms": 2,
+      "floor_range": [
+        2,
+        12
+      ],
+      "buildings": [
+        3,
+        4,
+        6
+      ]
+    },
+    {
+      "id": 156,
+      "institution": "Институт 1",
+      "status": "директор",
+      "weight": 0.9,
+      "rooms": 2,
+      "floor_range": [
+        3,
+        4
+      ],
+      "buildings": [
+        2,
+        4,
+        6
+      ]
+    },
+    {
+      "id": 157,
+      "institution": "Институт 6",
+      "status": "остальные",
+      "weight": 0.5,
+      "rooms": 1,
+      "floor_range": [
+        2,
+        12
+      ],
+      "buildings": [
+        1,
+        5,
+        6
+      ]
+    },
+    {
+      "id": 158,
+      "institution": "Институт 9",
+      "status": "директор",
+      "weight": 0.9,
+      "rooms": 3,
+      "floor_range": [
+        2,
+        12
+      ],
+      "buildings": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "id": 159,
+      "institution": "Институт 12",
+      "status": "доктор",
+      "weight": 1.0,
+      "rooms": 1,
+      "floor_range": [
+        3,
+        7
+      ],
+      "buildings": [
+        1,
+        5,
+        6
+      ]
+    },
+    {
+      "id": 160,
+      "institution": "Институт 11",
+      "status": "директор",
+      "weight": 0.9,
+      "rooms": 2,
+      "floor_range": [
+        2,
+        12
+      ],
+      "buildings": [
+        2,
+        3,
+        5
+      ]
+    },
+    {
+      "id": 161,
+      "institution": "Институт 11",
+      "status": "остальные",
+      "weight": 0.5,
+      "rooms": 3,
+      "floor_range": [
+        2,
+        12
+      ],
+      "buildings": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "id": 162,
+      "institution": "Институт 1",
+      "status": "остальные",
+      "weight": 0.5,
+      "rooms": 3,
+      "floor_range": [
+        2,
+        12
+      ],
+      "buildings": [
+        2,
+        3,
+        6
+      ]
+    },
+    {
+      "id": 163,
+      "institution": "Институт 5",
+      "status": "кандидат",
+      "weight": 0.8,
+      "rooms": 1,
+      "floor_range": [
+        3,
+        4
+      ],
+      "buildings": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "id": 164,
+      "institution": "Институт 10",
+      "status": "кандидат",
+      "weight": 0.8,
+      "rooms": 2,
+      "floor_range": [
+        2,
+        12
+      ],
+      "buildings": [
+        3,
+        6,
+        7
+      ]
+    },
+    {
+      "id": 165,
+      "institution": "Институт 8",
+      "status": "доктор",
+      "weight": 1.0,
+      "rooms": 1,
+      "floor_range": [
+        5,
+        9
+      ],
+      "buildings": [
+        1,
+        5,
+        6
+      ]
+    },
+    {
+      "id": 166,
+      "institution": "Институт 9",
+      "status": "директор",
+      "weight": 0.9,
+      "rooms": 1,
+      "floor_range": [
+        6,
+        10
+      ],
+      "buildings": [
+        1,
+        3,
+        4
+      ]
+    },
+    {
+      "id": 167,
+      "institution": "Институт 9",
+      "status": "доктор",
+      "weight": 1.0,
+      "rooms": 1,
+      "floor_range": [
+        2,
+        12
+      ],
+      "buildings": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "id": 168,
+      "institution": "Институт 11",
+      "status": "остальные",
+      "weight": 0.5,
+      "rooms": 1,
+      "floor_range": [
+        6,
+        10
+      ],
+      "buildings": [
+        4,
+        6,
+        7
+      ]
+    },
+    {
+      "id": 169,
+      "institution": "Институт 9",
+      "status": "директор",
+      "weight": 0.9,
+      "rooms": 3,
+      "floor_range": [
+        8,
+        9
+      ],
+      "buildings": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "id": 170,
+      "institution": "Институт 1",
+      "status": "остальные",
+      "weight": 0.5,
+      "rooms": 3,
+      "floor_range": [
+        2,
+        6
+      ],
+      "buildings": [
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "id": 171,
+      "institution": "Институт 12",
+      "status": "кандидат",
+      "weight": 0.8,
+      "rooms": 3,
+      "floor_range": [
+        2,
+        12
+      ],
+      "buildings": [
+        1,
+        3,
+        6
+      ]
+    },
+    {
+      "id": 172,
+      "institution": "Институт 1",
+      "status": "директор",
+      "weight": 0.9,
+      "rooms": 2,
+      "floor_range": [
+        3,
+        5
+      ],
+      "buildings": [
+        3,
+        6,
+        7
+      ]
+    },
+    {
+      "id": 173,
+      "institution": "Институт 7",
+      "status": "кандидат",
+      "weight": 0.8,
+      "rooms": 2,
+      "floor_range": [
+        5,
+        7
+      ],
+      "buildings": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "id": 174,
+      "institution": "Институт 1",
+      "status": "кандидат",
+      "weight": 0.8,
+      "rooms": 1,
+      "floor_range": [
+        5,
+        9
+      ],
+      "buildings": [
+        1,
+        6,
+        7
+      ]
+    },
+    {
+      "id": 175,
+      "institution": "Институт 11",
+      "status": "остальные",
+      "weight": 0.5,
+      "rooms": 2,
+      "floor_range": [
+        2,
+        12
+      ],
+      "buildings": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "id": 176,
+      "institution": "Институт 9",
+      "status": "директор",
+      "weight": 0.9,
+      "rooms": 3,
+      "floor_range": [
+        9,
+        10
+      ],
+      "buildings": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "id": 177,
+      "institution": "Институт 6",
+      "status": "директор",
+      "weight": 0.9,
+      "rooms": 1,
+      "floor_range": [
+        2,
+        12
+      ],
+      "buildings": [
+        1,
+        3,
+        5
+      ]
+    },
+    {
+      "id": 178,
+      "institution": "Институт 1",
+      "status": "директор",
+      "weight": 0.9,
+      "rooms": 1,
+      "floor_range": [
+        2,
+        12
+      ],
+      "buildings": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "id": 179,
+      "institution": "Институт 1",
+      "status": "директор",
+      "weight": 0.9,
+      "rooms": 1,
+      "floor_range": [
+        2,
+        12
+      ],
+      "buildings": [
+        1,
+        6,
+        7
+      ]
+    },
+    {
+      "id": 180,
+      "institution": "Институт 11",
+      "status": "директор",
+      "weight": 0.9,
+      "rooms": 1,
+      "floor_range": [
+        3,
+        6
+      ],
+      "buildings": [
+        1,
+        2,
+        4
+      ]
+    },
+    {
+      "id": 181,
+      "institution": "Институт 7",
+      "status": "кандидат",
+      "weight": 0.8,
+      "rooms": 1,
+      "floor_range": [
+        2,
+        12
+      ],
+      "buildings": [
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "id": 182,
+      "institution": "Институт 5",
+      "status": "остальные",
+      "weight": 0.5,
+      "rooms": 1,
+      "floor_range": [
+        2,
+        12
+      ],
+      "buildings": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "id": 183,
+      "institution": "Институт 1",
+      "status": "директор",
+      "weight": 0.9,
+      "rooms": 1,
+      "floor_range": [
+        7,
+        9
+      ],
+      "buildings": [
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "id": 184,
+      "institution": "Институт 1",
+      "status": "директор",
+      "weight": 0.9,
+      "rooms": 3,
+      "floor_range": [
+        6,
+        7
+      ],
+      "buildings": [
+        4,
+        6,
+        7
+      ]
+    },
+    {
+      "id": 185,
+      "institution": "Институт 8",
+      "status": "директор",
+      "weight": 0.9,
+      "rooms": 1,
+      "floor_range": [
+        6,
+        10
+      ],
+      "buildings": [
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "id": 186,
+      "institution": "Институт 5",
+      "status": "директор",
+      "weight": 0.9,
+      "rooms": 1,
+      "floor_range": [
+        4,
+        6
+      ],
+      "buildings": [
+        2,
+        4,
+        7
+      ]
+    },
+    {
+      "id": 187,
+      "institution": "Институт 1",
+      "status": "остальные",
+      "weight": 0.5,
+      "rooms": 1,
+      "floor_range": [
+        2,
+        12
+      ],
+      "buildings": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "id": 188,
+      "institution": "Институт 12",
+      "status": "доктор",
+      "weight": 1.0,
+      "rooms": 1,
+      "floor_range": [
+        3,
+        7
+      ],
+      "buildings": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "id": 189,
+      "institution": "Институт 2",
+      "status": "остальные",
+      "weight": 0.5,
+      "rooms": 2,
+      "floor_range": [
+        2,
+        6
+      ],
+      "buildings": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "id": 190,
+      "institution": "Институт 6",
+      "status": "директор",
+      "weight": 0.9,
+      "rooms": 1,
+      "floor_range": [
+        6,
+        8
+      ],
+      "buildings": [
+        3,
+        4,
+        6
+      ]
+    },
+    {
+      "id": 191,
+      "institution": "Институт 12",
+      "status": "остальные",
+      "weight": 0.5,
+      "rooms": 3,
+      "floor_range": [
+        2,
+        12
+      ],
+      "buildings": [
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "id": 192,
+      "institution": "Институт 4",
+      "status": "директор",
+      "weight": 0.9,
+      "rooms": 2,
+      "floor_range": [
+        2,
+        12
+      ],
+      "buildings": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "id": 193,
+      "institution": "Институт 11",
+      "status": "кандидат",
+      "weight": 0.8,
+      "rooms": 1,
+      "floor_range": [
+        2,
+        12
+      ],
+      "buildings": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "id": 194,
+      "institution": "Институт 8",
+      "status": "кандидат",
+      "weight": 0.8,
+      "rooms": 3,
+      "floor_range": [
+        6,
+        8
+      ],
+      "buildings": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "id": 195,
+      "institution": "Институт 6",
+      "status": "директор",
+      "weight": 0.9,
+      "rooms": 3,
+      "floor_range": [
+        2,
+        12
+      ],
+      "buildings": [
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "id": 196,
+      "institution": "Институт 6",
+      "status": "директор",
+      "weight": 0.9,
+      "rooms": 1,
+      "floor_range": [
+        7,
+        8
+      ],
+      "buildings": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "id": 197,
+      "institution": "Институт 11",
+      "status": "кандидат",
+      "weight": 0.8,
+      "rooms": 1,
+      "floor_range": [
+        2,
+        12
+      ],
+      "buildings": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "id": 198,
+      "institution": "Институт 2",
+      "status": "остальные",
+      "weight": 0.5,
+      "rooms": 2,
+      "floor_range": [
+        10,
+        12
+      ],
+      "buildings": [
+        1,
+        3,
+        7
+      ]
+    },
+    {
+      "id": 199,
+      "institution": "Институт 12",
+      "status": "директор",
+      "weight": 0.9,
+      "rooms": 2,
+      "floor_range": [
+        2,
+        3
+      ],
+      "buildings": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "id": 200,
+      "institution": "Институт 4",
+      "status": "директор",
+      "weight": 0.9,
+      "rooms": 2,
+      "floor_range": [
+        2,
+        12
+      ],
+      "buildings": [
+        4,
+        5,
+        7
+      ]
+    },
+    {
+      "id": 201,
+      "institution": "Институт 9",
+      "status": "директор",
+      "weight": 0.9,
+      "rooms": 2,
+      "floor_range": [
+        3,
+        7
+      ],
+      "buildings": [
+        1,
+        3,
+        5
+      ]
+    },
+    {
+      "id": 202,
+      "institution": "Институт 9",
+      "status": "доктор",
+      "weight": 1.0,
+      "rooms": 3,
+      "floor_range": [
+        2,
+        12
+      ],
+      "buildings": [
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "id": 203,
+      "institution": "Институт 7",
+      "status": "доктор",
+      "weight": 1.0,
+      "rooms": 3,
+      "floor_range": [
+        2,
+        12
+      ],
+      "buildings": [
+        3,
+        4,
+        6
+      ]
+    },
+    {
+      "id": 204,
+      "institution": "Институт 5",
+      "status": "доктор",
+      "weight": 1.0,
+      "rooms": 1,
+      "floor_range": [
+        4,
+        7
+      ],
+      "buildings": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "id": 205,
+      "institution": "Институт 1",
+      "status": "директор",
+      "weight": 0.9,
+      "rooms": 3,
+      "floor_range": [
+        2,
+        12
+      ],
+      "buildings": [
+        4,
+        6,
+        7
+      ]
+    },
+    {
+      "id": 206,
+      "institution": "Институт 7",
+      "status": "кандидат",
+      "weight": 0.8,
+      "rooms": 1,
+      "floor_range": [
+        2,
+        12
+      ],
+      "buildings": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "id": 207,
+      "institution": "Институт 1",
+      "status": "кандидат",
+      "weight": 0.8,
+      "rooms": 2,
+      "floor_range": [
+        8,
+        11
+      ],
+      "buildings": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "id": 208,
+      "institution": "Институт 12",
+      "status": "директор",
+      "weight": 0.9,
+      "rooms": 1,
+      "floor_range": [
+        2,
+        5
+      ],
+      "buildings": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "id": 209,
+      "institution": "Институт 11",
+      "status": "директор",
+      "weight": 0.9,
+      "rooms": 1,
+      "floor_range": [
+        2,
+        12
+      ],
+      "buildings": [
+        4,
+        6,
+        7
+      ]
+    },
+    {
+      "id": 210,
+      "institution": "Институт 5",
+      "status": "остальные",
+      "weight": 0.5,
+      "rooms": 2,
+      "floor_range": [
+        2,
+        12
+      ],
+      "buildings": [
+        3,
+        5,
+        7
+      ]
+    },
+    {
+      "id": 211,
+      "institution": "Институт 10",
+      "status": "доктор",
+      "weight": 1.0,
+      "rooms": 2,
+      "floor_range": [
+        2,
+        12
+      ],
+      "buildings": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "id": 212,
+      "institution": "Институт 4",
+      "status": "доктор",
+      "weight": 1.0,
+      "rooms": 2,
+      "floor_range": [
+        4,
+        8
+      ],
+      "buildings": [
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "id": 213,
+      "institution": "Институт 6",
+      "status": "остальные",
+      "weight": 0.5,
+      "rooms": 3,
+      "floor_range": [
+        2,
+        12
+      ],
+      "buildings": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "id": 214,
+      "institution": "Институт 9",
+      "status": "остальные",
+      "weight": 0.5,
+      "rooms": 1,
+      "floor_range": [
+        2,
+        12
+      ],
+      "buildings": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "id": 215,
+      "institution": "Институт 7",
+      "status": "остальные",
+      "weight": 0.5,
+      "rooms": 1,
+      "floor_range": [
+        5,
+        6
+      ],
+      "buildings": [
+        4,
+        5,
+        7
+      ]
+    },
+    {
+      "id": 216,
+      "institution": "Институт 11",
+      "status": "директор",
+      "weight": 0.9,
+      "rooms": 1,
+      "floor_range": [
+        2,
+        12
+      ],
+      "buildings": [
+        2,
+        4,
+        5
+      ]
+    },
+    {
+      "id": 217,
+      "institution": "Институт 5",
+      "status": "остальные",
+      "weight": 0.5,
+      "rooms": 2,
+      "floor_range": [
+        2,
+        3
+      ],
+      "buildings": [
+        3,
+        4,
+        6
+      ]
+    },
+    {
+      "id": 218,
+      "institution": "Институт 10",
+      "status": "директор",
+      "weight": 0.9,
+      "rooms": 1,
+      "floor_range": [
+        9,
+        12
+      ],
+      "buildings": [
+        3,
+        4,
+        7
+      ]
+    },
+    {
+      "id": 219,
+      "institution": "Институт 3",
+      "status": "кандидат",
+      "weight": 0.8,
+      "rooms": 1,
+      "floor_range": [
+        2,
+        12
+      ],
+      "buildings": [
+        1,
+        4,
+        6
+      ]
+    },
+    {
+      "id": 220,
+      "institution": "Институт 12",
+      "status": "остальные",
+      "weight": 0.5,
+      "rooms": 2,
+      "floor_range": [
+        2,
+        12
+      ],
+      "buildings": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "id": 221,
+      "institution": "Институт 4",
+      "status": "кандидат",
+      "weight": 0.8,
+      "rooms": 1,
+      "floor_range": [
+        2,
+        12
+      ],
+      "buildings": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "id": 222,
+      "institution": "Институт 3",
+      "status": "директор",
+      "weight": 0.9,
+      "rooms": 1,
+      "floor_range": [
+        2,
+        12
+      ],
+      "buildings": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "id": 223,
+      "institution": "Институт 4",
+      "status": "директор",
+      "weight": 0.9,
+      "rooms": 1,
+      "floor_range": [
+        2,
+        12
+      ],
+      "buildings": [
+        2,
+        4,
+        5
+      ]
+    },
+    {
+      "id": 224,
+      "institution": "Институт 1",
+      "status": "директор",
+      "weight": 0.9,
+      "rooms": 3,
+      "floor_range": [
+        2,
+        12
+      ],
+      "buildings": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "id": 225,
+      "institution": "Институт 11",
+      "status": "остальные",
+      "weight": 0.5,
+      "rooms": 1,
+      "floor_range": [
+        2,
+        12
+      ],
+      "buildings": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "id": 226,
+      "institution": "Институт 6",
+      "status": "директор",
+      "weight": 0.9,
+      "rooms": 1,
+      "floor_range": [
+        2,
+        12
+      ],
+      "buildings": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "id": 227,
+      "institution": "Институт 9",
+      "status": "кандидат",
+      "weight": 0.8,
+      "rooms": 3,
+      "floor_range": [
+        2,
+        12
+      ],
+      "buildings": [
+        1,
+        6,
+        7
+      ]
+    },
+    {
+      "id": 228,
+      "institution": "Институт 4",
+      "status": "кандидат",
+      "weight": 0.8,
+      "rooms": 3,
+      "floor_range": [
+        4,
+        7
+      ],
+      "buildings": [
+        1,
+        3,
+        5
+      ]
+    },
+    {
+      "id": 229,
+      "institution": "Институт 9",
+      "status": "директор",
+      "weight": 0.9,
+      "rooms": 1,
+      "floor_range": [
+        2,
+        12
+      ],
+      "buildings": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "id": 230,
+      "institution": "Институт 9",
+      "status": "кандидат",
+      "weight": 0.8,
+      "rooms": 2,
+      "floor_range": [
+        2,
+        3
+      ],
+      "buildings": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "id": 231,
+      "institution": "Институт 1",
+      "status": "остальные",
+      "weight": 0.5,
+      "rooms": 2,
+      "floor_range": [
+        2,
+        12
+      ],
+      "buildings": [
+        2,
+        4,
+        5
+      ]
+    },
+    {
+      "id": 232,
+      "institution": "Институт 1",
+      "status": "остальные",
+      "weight": 0.5,
+      "rooms": 2,
+      "floor_range": [
+        8,
+        10
+      ],
+      "buildings": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "id": 233,
+      "institution": "Институт 4",
+      "status": "доктор",
+      "weight": 1.0,
+      "rooms": 1,
+      "floor_range": [
+        7,
+        9
+      ],
+      "buildings": [
+        2,
+        4,
+        7
+      ]
+    },
+    {
+      "id": 234,
+      "institution": "Институт 11",
+      "status": "директор",
+      "weight": 0.9,
+      "rooms": 3,
+      "floor_range": [
+        2,
+        12
+      ],
+      "buildings": [
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "id": 235,
+      "institution": "Институт 1",
+      "status": "кандидат",
+      "weight": 0.8,
+      "rooms": 1,
+      "floor_range": [
+        8,
+        12
+      ],
+      "buildings": [
+        1,
+        2,
+        6
+      ]
+    },
+    {
+      "id": 236,
+      "institution": "Институт 9",
+      "status": "кандидат",
+      "weight": 0.8,
+      "rooms": 3,
+      "floor_range": [
+        9,
+        11
+      ],
+      "buildings": [
+        3,
+        5,
+        7
+      ]
+    },
+    {
+      "id": 237,
+      "institution": "Институт 12",
+      "status": "директор",
+      "weight": 0.9,
+      "rooms": 3,
+      "floor_range": [
+        2,
+        12
+      ],
+      "buildings": [
+        1,
+        4,
+        5
+      ]
+    },
+    {
+      "id": 238,
+      "institution": "Институт 4",
+      "status": "директор",
+      "weight": 0.9,
+      "rooms": 1,
+      "floor_range": [
+        3,
+        4
+      ],
+      "buildings": [
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "id": 239,
+      "institution": "Институт 6",
+      "status": "остальные",
+      "weight": 0.5,
+      "rooms": 2,
+      "floor_range": [
+        2,
+        6
+      ],
+      "buildings": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "id": 240,
+      "institution": "Институт 8",
+      "status": "кандидат",
+      "weight": 0.8,
+      "rooms": 2,
+      "floor_range": [
+        4,
+        5
+      ],
+      "buildings": [
+        4,
+        5,
+        7
+      ]
+    },
+    {
+      "id": 241,
+      "institution": "Институт 12",
+      "status": "директор",
+      "weight": 0.9,
+      "rooms": 2,
+      "floor_range": [
+        2,
+        12
+      ],
+      "buildings": [
+        2,
+        3,
+        6
+      ]
+    },
+    {
+      "id": 242,
+      "institution": "Институт 6",
+      "status": "доктор",
+      "weight": 1.0,
+      "rooms": 1,
+      "floor_range": [
+        2,
+        12
+      ],
+      "buildings": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "id": 243,
+      "institution": "Институт 7",
+      "status": "кандидат",
+      "weight": 0.8,
+      "rooms": 3,
+      "floor_range": [
+        7,
+        10
+      ],
+      "buildings": [
+        2,
+        3,
+        5
+      ]
+    },
+    {
+      "id": 244,
+      "institution": "Институт 7",
+      "status": "директор",
+      "weight": 0.9,
+      "rooms": 2,
+      "floor_range": [
+        8,
+        9
+      ],
+      "buildings": [
+        1,
+        3,
+        4
+      ]
+    },
+    {
+      "id": 245,
+      "institution": "Институт 9",
+      "status": "остальные",
+      "weight": 0.5,
+      "rooms": 2,
+      "floor_range": [
+        4,
+        8
+      ],
+      "buildings": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "id": 246,
+      "institution": "Институт 12",
+      "status": "остальные",
+      "weight": 0.5,
+      "rooms": 2,
+      "floor_range": [
+        2,
+        12
+      ],
+      "buildings": [
+        1,
+        5,
+        6
+      ]
+    },
+    {
+      "id": 247,
+      "institution": "Институт 7",
+      "status": "остальные",
+      "weight": 0.5,
+      "rooms": 2,
+      "floor_range": [
+        5,
+        6
+      ],
+      "buildings": [
+        2,
+        6,
+        7
+      ]
+    },
+    {
+      "id": 248,
+      "institution": "Институт 1",
+      "status": "директор",
+      "weight": 0.9,
+      "rooms": 1,
+      "floor_range": [
+        2,
+        12
+      ],
+      "buildings": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "id": 249,
+      "institution": "Институт 11",
+      "status": "остальные",
+      "weight": 0.5,
+      "rooms": 3,
+      "floor_range": [
+        10,
+        12
+      ],
+      "buildings": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "id": 250,
+      "institution": "Институт 4",
+      "status": "директор",
+      "weight": 0.9,
+      "rooms": 2,
+      "floor_range": [
+        2,
+        12
+      ],
+      "buildings": [
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "id": 251,
+      "institution": "Институт 5",
+      "status": "директор",
+      "weight": 0.9,
+      "rooms": 2,
+      "floor_range": [
+        2,
+        12
+      ],
+      "buildings": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "id": 252,
+      "institution": "Институт 9",
+      "status": "директор",
+      "weight": 0.9,
+      "rooms": 1,
+      "floor_range": [
+        2,
+        12
+      ],
+      "buildings": [
+        2,
+        3,
+        5
+      ]
+    },
+    {
+      "id": 253,
+      "institution": "Институт 12",
+      "status": "остальные",
+      "weight": 0.5,
+      "rooms": 2,
+      "floor_range": [
+        2,
+        12
+      ],
+      "buildings": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "id": 254,
+      "institution": "Институт 7",
+      "status": "директор",
+      "weight": 0.9,
+      "rooms": 3,
+      "floor_range": [
+        5,
+        9
+      ],
+      "buildings": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "id": 255,
+      "institution": "Институт 11",
+      "status": "остальные",
+      "weight": 0.5,
+      "rooms": 3,
+      "floor_range": [
+        7,
+        11
+      ],
+      "buildings": [
+        1,
+        3,
+        6
+      ]
+    }
+  ]
+}

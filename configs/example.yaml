@@ -1,0 +1,24 @@
+seed: 42
+
+fund:
+  buildings: 3
+  plain_buildings: 2
+  floors: 12
+  corner_upgrade: true
+  total_area: 14690  # R для расчёта квот, м²
+
+quotas:
+  method: proportional
+  institutions: 5
+  rates:  # Если убрать поле, ставки от 70 до 300 генерируются по seed.
+    ИДСТУ: 83
+    ИЗК: 150
+    ИСЗФ: 300
+    ЛИН: 70
+    ИХ: 90
+
+owners:
+  count: 96
+  min_rooms: 1
+  max_rooms: 3
+  status_mix: [0.1, 0.2, 0.4, 0.3]  # доктора, кандидаты, директора, остальные

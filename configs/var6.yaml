@@ -1,0 +1,19 @@
+seed: 42
+
+fund:
+  buildings: 7
+  plain_buildings: 3
+  floors: 12
+  corner_upgrade: false
+  total_area: 27000  # R для расчёта квот, м²
+
+quotas:
+  method: proportional
+  institutions: 12
+  # Ставки институтов генерируются по seed.
+
+owners:
+  count: 256
+  min_rooms: 1
+  max_rooms: 3
+  status_mix: [0.1, 0.2, 0.4, 0.3]  # доктора, кандидаты, директора, остальные
